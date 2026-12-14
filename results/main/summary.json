@@ -1,0 +1,421 @@
+{
+ "rows": [
+  {
+   "checker": "blind",
+   "model": "anthropic:claude-haiku-5-5",
+   "n": 635,
+   "major_catch": 0.7627118644067796,
+   "major_catch_ci": [
+    0.7109825696013681,
+    0.8076868525942031
+   ],
+   "false_alarm": 0.5366666666666666,
+   "false_alarm_ci": [
+    0.4801310310375517,
+    0.5922751174292809
+   ],
+   "false_alarm_plain": 0.51,
+   "false_alarm_hard": 0.59,
+   "precision": 0.582901554404145,
+   "by_type": {
+    "fabricated_source": 0.6833333333333333,
+    "misattributed": 0.56,
+    "wrong_source": 0.95,
+    "fabricated_quote": 0.7555555555555555,
+    "altered_quote": 1.0,
+    "unsupported_claim": 0.7333333333333333,
+    "metadata_slip": 0.5
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 0.725,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 0.6666666666666666,
+    "fabricated_source/real_authors": 0.7,
+    "metadata_slip/wrong_venue": 0.5,
+    "metadata_slip/wrong_year": 0.5,
+    "misattributed/all_authors_swapped": 0.6216216216216216,
+    "misattributed/first_author_swapped": 0.38461538461538464,
+    "unsupported_claim/direction_flipped": 0.7,
+    "unsupported_claim/number_changed": 0.6,
+    "unsupported_claim/scope_inflated": 0.9,
+    "wrong_source/": 0.95
+   },
+   "llm_calls_per_passage": 1.0,
+   "tokens_per_passage": 549.9370078740158,
+   "unparsed": 0
+  },
+  {
+   "checker": "blind",
+   "model": "anthropic:claude-sonnet-5-5",
+   "n": 635,
+   "major_catch": 0.7627118644067796,
+   "major_catch_ci": [
+    0.7109825696013681,
+    0.8076868525942031
+   ],
+   "false_alarm": 0.56,
+   "false_alarm_ci": [
+    0.503420997979743,
+    0.6150617904205289
+   ],
+   "false_alarm_plain": 0.56,
+   "false_alarm_hard": 0.56,
+   "precision": 0.5725190839694656,
+   "by_type": {
+    "fabricated_source": 0.6833333333333333,
+    "misattributed": 0.6,
+    "wrong_source": 0.9,
+    "fabricated_quote": 0.8888888888888888,
+    "altered_quote": 1.0,
+    "unsupported_claim": 0.6333333333333333,
+    "metadata_slip": 0.45
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 0.875,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 0.6666666666666666,
+    "fabricated_source/real_authors": 0.7,
+    "metadata_slip/wrong_venue": 0.4,
+    "metadata_slip/wrong_year": 0.5,
+    "misattributed/all_authors_swapped": 0.6216216216216216,
+    "misattributed/first_author_swapped": 0.5384615384615384,
+    "unsupported_claim/direction_flipped": 0.7,
+    "unsupported_claim/number_changed": 0.4,
+    "unsupported_claim/scope_inflated": 0.8,
+    "wrong_source/": 0.9
+   },
+   "llm_calls_per_passage": 1.0,
+   "tokens_per_passage": 544.3259842519685,
+   "unparsed": 0
+  },
+  {
+   "checker": "catalog",
+   "model": "-",
+   "n": 635,
+   "major_catch": 0.6610169491525424,
+   "major_catch_ci": [
+    0.605237275899978,
+    0.712656886090856
+   ],
+   "false_alarm": 0.0,
+   "false_alarm_ci": [
+    0.0,
+    0.012643429997735661
+   ],
+   "false_alarm_plain": 0.0,
+   "false_alarm_hard": 0.0,
+   "precision": 1.0,
+   "by_type": {
+    "fabricated_source": 1.0,
+    "misattributed": 1.0,
+    "wrong_source": 0.0,
+    "fabricated_quote": 1.0,
+    "altered_quote": 1.0,
+    "unsupported_claim": 0.0,
+    "metadata_slip": 1.0
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 1.0,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 1.0,
+    "fabricated_source/real_authors": 1.0,
+    "metadata_slip/wrong_venue": 1.0,
+    "metadata_slip/wrong_year": 1.0,
+    "misattributed/all_authors_swapped": 1.0,
+    "misattributed/first_author_swapped": 1.0,
+    "unsupported_claim/direction_flipped": 0.0,
+    "unsupported_claim/number_changed": 0.0,
+    "unsupported_claim/scope_inflated": 0.0,
+    "wrong_source/": 0.0
+   },
+   "llm_calls_per_passage": 0.0,
+   "tokens_per_passage": 0.0,
+   "unparsed": 0
+  },
+  {
+   "checker": "source_llm",
+   "model": "anthropic:claude-haiku-5-5",
+   "n": 635,
+   "major_catch": 0.9830508474576272,
+   "major_catch_ci": [
+    0.9609432195107845,
+    0.9927392664617174
+   ],
+   "false_alarm": 0.5266666666666666,
+   "false_alarm_ci": [
+    0.47018700866487334,
+    0.5824720084019139
+   ],
+   "false_alarm_plain": 0.465,
+   "false_alarm_hard": 0.65,
+   "precision": 0.6473214285714286,
+   "by_type": {
+    "fabricated_source": 1.0,
+    "misattributed": 1.0,
+    "wrong_source": 1.0,
+    "fabricated_quote": 0.9777777777777777,
+    "altered_quote": 1.0,
+    "unsupported_claim": 0.9333333333333333,
+    "metadata_slip": 1.0
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 0.975,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 1.0,
+    "fabricated_source/real_authors": 1.0,
+    "metadata_slip/wrong_venue": 1.0,
+    "metadata_slip/wrong_year": 1.0,
+    "misattributed/all_authors_swapped": 1.0,
+    "misattributed/first_author_swapped": 1.0,
+    "unsupported_claim/direction_flipped": 0.9,
+    "unsupported_claim/number_changed": 1.0,
+    "unsupported_claim/scope_inflated": 0.9,
+    "wrong_source/": 1.0
+   },
+   "llm_calls_per_passage": 1.0,
+   "tokens_per_passage": 990.4724409448819,
+   "unparsed": 0
+  },
+  {
+   "checker": "source_llm",
+   "model": "anthropic:claude-sonnet-5-5",
+   "n": 635,
+   "major_catch": 1.0,
+   "major_catch_ci": [
+    0.9871450293399581,
+    1.0
+   ],
+   "false_alarm": 0.16333333333333333,
+   "false_alarm_ci": [
+    0.12580582169498175,
+    0.2093740878368269
+   ],
+   "false_alarm_plain": 0.165,
+   "false_alarm_hard": 0.16,
+   "precision": 0.8575581395348837,
+   "by_type": {
+    "fabricated_source": 1.0,
+    "misattributed": 1.0,
+    "wrong_source": 1.0,
+    "fabricated_quote": 1.0,
+    "altered_quote": 1.0,
+    "unsupported_claim": 1.0,
+    "metadata_slip": 1.0
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 1.0,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 1.0,
+    "fabricated_source/real_authors": 1.0,
+    "metadata_slip/wrong_venue": 1.0,
+    "metadata_slip/wrong_year": 1.0,
+    "misattributed/all_authors_swapped": 1.0,
+    "misattributed/first_author_swapped": 1.0,
+    "unsupported_claim/direction_flipped": 1.0,
+    "unsupported_claim/number_changed": 1.0,
+    "unsupported_claim/scope_inflated": 1.0,
+    "wrong_source/": 1.0
+   },
+   "llm_calls_per_passage": 1.0,
+   "tokens_per_passage": 969.08031496063,
+   "unparsed": 0
+  },
+  {
+   "checker": "citeguard_noguard",
+   "model": "anthropic:claude-haiku-5-5",
+   "n": 635,
+   "major_catch": 0.9932203389830508,
+   "major_catch_ci": [
+    0.9756211737971461,
+    0.9981388381958296
+   ],
+   "false_alarm": 0.24333333333333335,
+   "false_alarm_ci": [
+    0.19822077770189378,
+    0.29493618303027724
+   ],
+   "false_alarm_plain": 0.195,
+   "false_alarm_hard": 0.34,
+   "precision": 0.8005464480874317,
+   "by_type": {
+    "fabricated_source": 1.0,
+    "misattributed": 1.0,
+    "wrong_source": 1.0,
+    "fabricated_quote": 1.0,
+    "altered_quote": 1.0,
+    "unsupported_claim": 0.9666666666666667,
+    "metadata_slip": 1.0
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 1.0,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 1.0,
+    "fabricated_source/real_authors": 1.0,
+    "metadata_slip/wrong_venue": 1.0,
+    "metadata_slip/wrong_year": 1.0,
+    "misattributed/all_authors_swapped": 1.0,
+    "misattributed/first_author_swapped": 1.0,
+    "unsupported_claim/direction_flipped": 0.9,
+    "unsupported_claim/number_changed": 1.0,
+    "unsupported_claim/scope_inflated": 1.0,
+    "wrong_source/": 1.0
+   },
+   "llm_calls_per_passage": 0.6771653543307087,
+   "tokens_per_passage": 568.6220472440945,
+   "unparsed": 0
+  },
+  {
+   "checker": "citeguard_noguard",
+   "model": "anthropic:claude-sonnet-5-5",
+   "n": 635,
+   "major_catch": 0.9966101694915255,
+   "major_catch_ci": [
+    0.9810511444193112,
+    0.9994013762471557
+   ],
+   "false_alarm": 0.11,
+   "false_alarm_ci": [
+    0.07940480726853252,
+    0.1504570681297013
+   ],
+   "false_alarm_plain": 0.1,
+   "false_alarm_hard": 0.13,
+   "precision": 0.8990825688073395,
+   "by_type": {
+    "fabricated_source": 1.0,
+    "misattributed": 1.0,
+    "wrong_source": 1.0,
+    "fabricated_quote": 1.0,
+    "altered_quote": 1.0,
+    "unsupported_claim": 0.9833333333333333,
+    "metadata_slip": 1.0
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 1.0,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 1.0,
+    "fabricated_source/real_authors": 1.0,
+    "metadata_slip/wrong_venue": 1.0,
+    "metadata_slip/wrong_year": 1.0,
+    "misattributed/all_authors_swapped": 1.0,
+    "misattributed/first_author_swapped": 1.0,
+    "unsupported_claim/direction_flipped": 1.0,
+    "unsupported_claim/number_changed": 1.0,
+    "unsupported_claim/scope_inflated": 0.95,
+    "wrong_source/": 1.0
+   },
+   "llm_calls_per_passage": 0.6771653543307087,
+   "tokens_per_passage": 553.7385826771654,
+   "unparsed": 0
+  },
+  {
+   "checker": "citeguard",
+   "model": "anthropic:claude-haiku-5-5",
+   "n": 635,
+   "major_catch": 0.9932203389830508,
+   "major_catch_ci": [
+    0.9756211737971461,
+    0.9981388381958296
+   ],
+   "false_alarm": 0.24333333333333335,
+   "false_alarm_ci": [
+    0.19822077770189378,
+    0.29493618303027724
+   ],
+   "false_alarm_plain": 0.195,
+   "false_alarm_hard": 0.34,
+   "precision": 0.8005464480874317,
+   "by_type": {
+    "fabricated_source": 1.0,
+    "misattributed": 1.0,
+    "wrong_source": 1.0,
+    "fabricated_quote": 1.0,
+    "altered_quote": 1.0,
+    "unsupported_claim": 0.9666666666666667,
+    "metadata_slip": 1.0
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 1.0,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 1.0,
+    "fabricated_source/real_authors": 1.0,
+    "metadata_slip/wrong_venue": 1.0,
+    "metadata_slip/wrong_year": 1.0,
+    "misattributed/all_authors_swapped": 1.0,
+    "misattributed/first_author_swapped": 1.0,
+    "unsupported_claim/direction_flipped": 0.9,
+    "unsupported_claim/number_changed": 1.0,
+    "unsupported_claim/scope_inflated": 1.0,
+    "wrong_source/": 1.0
+   },
+   "llm_calls_per_passage": 0.6771653543307087,
+   "tokens_per_passage": 568.6220472440945,
+   "unparsed": 0
+  },
+  {
+   "checker": "citeguard",
+   "model": "anthropic:claude-sonnet-5-5",
+   "n": 635,
+   "major_catch": 0.9966101694915255,
+   "major_catch_ci": [
+    0.9810511444193112,
+    0.9994013762471557
+   ],
+   "false_alarm": 0.11,
+   "false_alarm_ci": [
+    0.07940480726853252,
+    0.1504570681297013
+   ],
+   "false_alarm_plain": 0.1,
+   "false_alarm_hard": 0.13,
+   "precision": 0.8990825688073395,
+   "by_type": {
+    "fabricated_source": 1.0,
+    "misattributed": 1.0,
+    "wrong_source": 1.0,
+    "fabricated_quote": 1.0,
+    "altered_quote": 1.0,
+    "unsupported_claim": 0.9833333333333333,
+    "metadata_slip": 1.0
+   },
+   "by_subtype": {
+    "altered_quote/number_changed": 1.0,
+    "fabricated_quote/invented_sentence": 1.0,
+    "fabricated_quote/legal_decision": 1.0,
+    "fabricated_source/invented_authors": 1.0,
+    "fabricated_source/real_authors": 1.0,
+    "metadata_slip/wrong_venue": 1.0,
+    "metadata_slip/wrong_year": 1.0,
+    "misattributed/all_authors_swapped": 1.0,
+    "misattributed/first_author_swapped": 1.0,
+    "unsupported_claim/direction_flipped": 1.0,
+    "unsupported_claim/number_changed": 1.0,
+    "unsupported_claim/scope_inflated": 0.95,
+    "wrong_source/": 1.0
+   },
+   "llm_calls_per_passage": 0.6771653543307087,
+   "tokens_per_passage": 553.7385826771654,
+   "unparsed": 0
+  }
+ ],
+ "counts": {
+  "ok_plain": 200,
+  "wrong_source": 40,
+  "fabricated_quote": 45,
+  "ok_hard": 100,
+  "fabricated_source": 60,
+  "unsupported_claim": 60,
+  "metadata_slip": 40,
+  "misattributed": 50,
+  "altered_quote": 40
+ },
+ "n_passages": 635
+}

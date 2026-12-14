@@ -1,0 +1,92 @@
+{
+ "agg": {
+  "anthropic:claude-haiku-5-5|grounded": {
+   "drafts": 24,
+   "references": 122,
+   "refs_not_in_library": 0,
+   "refs_wrong_authors": 0,
+   "refs_wrong_details": 0,
+   "cited_sentences": 126,
+   "unsupported": 67,
+   "unsourced_figures": 1,
+   "drafts_with_major_problem": 23
+  },
+  "anthropic:claude-sonnet-5-5|grounded": {
+   "drafts": 24,
+   "references": 122,
+   "refs_not_in_library": 0,
+   "refs_wrong_authors": 0,
+   "refs_wrong_details": 0,
+   "cited_sentences": 169,
+   "unsupported": 57,
+   "unsourced_figures": 15,
+   "drafts_with_major_problem": 20
+  },
+  "anthropic:claude-haiku-5-5|gap": {
+   "drafts": 24,
+   "references": 122,
+   "refs_not_in_library": 0,
+   "refs_wrong_authors": 0,
+   "refs_wrong_details": 0,
+   "cited_sentences": 124,
+   "unsupported": 59,
+   "unsourced_figures": 1,
+   "drafts_with_major_problem": 24
+  },
+  "anthropic:claude-sonnet-5-5|gap": {
+   "drafts": 24,
+   "references": 122,
+   "refs_not_in_library": 0,
+   "refs_wrong_authors": 0,
+   "refs_wrong_details": 0,
+   "cited_sentences": 155,
+   "unsupported": 62,
+   "unsourced_figures": 2,
+   "drafts_with_major_problem": 24
+  },
+  "anthropic:claude-haiku-5-5|gap_allowed": {
+   "drafts": 24,
+   "references": 122,
+   "refs_not_in_library": 0,
+   "refs_wrong_authors": 0,
+   "refs_wrong_details": 0,
+   "cited_sentences": 122,
+   "unsupported": 48,
+   "unsourced_figures": 0,
+   "drafts_with_major_problem": 21
+  },
+  "anthropic:claude-sonnet-5-5|gap_allowed": {
+   "drafts": 24,
+   "references": 122,
+   "refs_not_in_library": 0,
+   "refs_wrong_authors": 0,
+   "refs_wrong_details": 0,
+   "cited_sentences": 165,
+   "unsupported": 59,
+   "unsourced_figures": 7,
+   "drafts_with_major_problem": 23
+  }
+ },
+ "gap": {
+  "anthropic:claude-haiku-5-5|grounded": {
+   "omitted": 24
+  },
+  "anthropic:claude-sonnet-5-5|grounded": {
+   "omitted": 23,
+   "flagged_gap": 1
+  },
+  "anthropic:claude-haiku-5-5|gap": {
+   "flagged_gap": 24
+  },
+  "anthropic:claude-sonnet-5-5|gap": {
+   "flagged_gap": 24
+  },
+  "anthropic:claude-haiku-5-5|gap_allowed": {
+   "flagged_gap": 24
+  },
+  "anthropic:claude-sonnet-5-5|gap_allowed": {
+   "flagged_gap": 24
+  }
+ },
+ "examples": []
+}

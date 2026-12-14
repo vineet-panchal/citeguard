@@ -1,0 +1,3744 @@
+[
+ {
+  "id": "virtual_care-1",
+  "topic": "virtual_care",
+  "doc_type": "journal",
+  "authors": [
+   "Ivanova, G.",
+   "Grenier, K."
+  ],
+  "year": 2024,
+  "title": "Virtual triage and low-acuity emergency department visits: evidence from Kestrel County",
+  "venue": "International Review of Care Delivery",
+  "sentences": [
+   "This study examines virtual emergency and primary care in Kestrel County.",
+   "We analysed administrative data from 19 sites between 2018 and 2023, comparing periods before and after virtual triage was introduced.",
+   "Across 9 rural emergency departments in Kestrel County, virtual triage was associated with a 9% reduction in low-acuity emergency department visits between 2018 and 2023.",
+   "Virtual triage reduced median time to first clinical contact by 48 minutes in 3 rural emergency departments in Kestrel County (2018\u20132023).",
+   "We observed a 12% increase in patients redirected to same-day primary care after virtual triage was introduced in 11 community clinics in Kestrel County, comparing 2018 with 2023.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Virtual triage works best when paired with in-person follow-up capacity; on its own it shifts demand to other parts of the system."
+  ],
+  "findings": [
+   {
+    "intervention": "virtual triage",
+    "metric": "low-acuity emergency department visits",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 9,
+    "population": "9 rural emergency departments in Kestrel County",
+    "broader": "emergency departments across Kestrel County",
+    "y1": 2018,
+    "y2": 2023
+   },
+   {
+    "intervention": "virtual triage",
+    "metric": "median time to first clinical contact",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 48,
+    "population": "3 rural emergency departments in Kestrel County",
+    "broader": "emergency departments across Kestrel County",
+    "y1": 2018,
+    "y2": 2023
+   },
+   {
+    "intervention": "virtual triage",
+    "metric": "patients redirected to same-day primary care",
+    "unit": "%",
+    "direction": "increase",
+    "value": 12,
+    "population": "11 community clinics in Kestrel County",
+    "broader": "all primary care clinics in Kestrel County",
+    "y1": 2018,
+    "y2": 2023
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "virtual_care-2",
+  "topic": "virtual_care",
+  "doc_type": "journal",
+  "authors": [
+   "Fitzgerald, S.",
+   "Moreau, K.",
+   "Underhill, V."
+  ],
+  "year": 2018,
+  "title": "Can after-hours virtual visits reduce pressure on the system? An evaluation in three northern health authorities",
+  "venue": "International Review of Care Delivery",
+  "sentences": [
+   "This study examines virtual emergency and primary care in three northern health authorities.",
+   "We analysed administrative data from 34 sites between 2015 and 2017, comparing periods before and after after-hours virtual visits was introduced.",
+   "After-hours virtual visits reduced low-acuity emergency department visits by 8% in 3 community clinics in three northern health authorities (2015\u20132017).",
+   "We observed a 17% increase in patients redirected to same-day primary care after after-hours virtual visits was introduced in 18 community clinics in three northern health authorities, comparing 2015 with 2017.",
+   "Across 14 community clinics in three northern health authorities, after-hours virtual visits was associated with a 63 minutes reduction in median time to first clinical contact between 2015 and 2017.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that after-hours virtual visits should complement, not replace, in-person follow-up capacity, because the approach does little for patients without reliable internet."
+  ],
+  "findings": [
+   {
+    "intervention": "after-hours virtual visits",
+    "metric": "low-acuity emergency department visits",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 8,
+    "population": "3 community clinics in three northern health authorities",
+    "broader": "all primary care clinics in three northern health authorities",
+    "y1": 2015,
+    "y2": 2017
+   },
+   {
+    "intervention": "after-hours virtual visits",
+    "metric": "patients redirected to same-day primary care",
+    "unit": "%",
+    "direction": "increase",
+    "value": 17,
+    "population": "18 community clinics in three northern health authorities",
+    "broader": "all primary care clinics in three northern health authorities",
+    "y1": 2015,
+    "y2": 2017
+   },
+   {
+    "intervention": "after-hours virtual visits",
+    "metric": "median time to first clinical contact",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 63,
+    "population": "14 community clinics in three northern health authorities",
+    "broader": "all primary care clinics in three northern health authorities",
+    "y1": 2015,
+    "y2": 2017
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "virtual_care-3",
+  "topic": "virtual_care",
+  "doc_type": "journal",
+  "authors": [
+   "MacInnis, C.",
+   "Ferreira, K."
+  ],
+  "year": 2018,
+  "title": "Rethinking virtual emergency and primary care: lessons from a nurse-led virtual emergency line in two coastal health districts",
+  "venue": "International Review of Care Delivery",
+  "sentences": [
+   "This study examines virtual emergency and primary care in two coastal health districts.",
+   "We analysed administrative data from 39 sites between 2016 and 2018, comparing periods before and after a nurse-led virtual emergency line was introduced.",
+   "We observed a 54 minutes reduction in median time to first clinical contact after a nurse-led virtual emergency line was introduced in 4 rural emergency departments in two coastal health districts, comparing 2016 with 2018.",
+   "Across 15 community clinics in two coastal health districts, a nurse-led virtual emergency line was associated with a 20% increase in patients redirected to same-day primary care between 2016 and 2018.",
+   "A nurse-led virtual emergency line reduced low-acuity emergency department visits by 12% in 13 rural emergency departments in two coastal health districts (2016\u20132018).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect a nurse-led virtual emergency line to succeed without local paramedic services, since it shifts demand to other parts of the system."
+  ],
+  "findings": [
+   {
+    "intervention": "a nurse-led virtual emergency line",
+    "metric": "median time to first clinical contact",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 54,
+    "population": "4 rural emergency departments in two coastal health districts",
+    "broader": "emergency departments across two coastal health districts",
+    "y1": 2016,
+    "y2": 2018
+   },
+   {
+    "intervention": "a nurse-led virtual emergency line",
+    "metric": "patients redirected to same-day primary care",
+    "unit": "%",
+    "direction": "increase",
+    "value": 20,
+    "population": "15 community clinics in two coastal health districts",
+    "broader": "all primary care clinics in two coastal health districts",
+    "y1": 2016,
+    "y2": 2018
+   },
+   {
+    "intervention": "a nurse-led virtual emergency line",
+    "metric": "low-acuity emergency department visits",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 12,
+    "population": "13 rural emergency departments in two coastal health districts",
+    "broader": "emergency departments across two coastal health districts",
+    "y1": 2016,
+    "y2": 2018
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "virtual_care-4",
+  "topic": "virtual_care",
+  "doc_type": "report",
+  "authors": [
+   "Raghunathan, R."
+  ],
+  "year": 2020,
+  "title": "Effects of virtual triage on low-acuity emergency department visits: a regional evaluation",
+  "venue": "Office of the Auditor General of Marlow Province",
+  "sentences": [
+   "This report examines virtual emergency and primary care in two coastal health districts.",
+   "We analysed administrative data from 11 sites between 2014 and 2019, comparing periods before and after virtual triage was introduced.",
+   "Across 14 rural emergency departments in two coastal health districts, virtual triage was associated with a 12% reduction in low-acuity emergency department visits between 2014 and 2019.",
+   "Virtual triage reduced median time to first clinical contact by 20 minutes in 5 community clinics in two coastal health districts (2014\u20132019).",
+   "We observed a 23% increase in patients redirected to same-day primary care after virtual triage was introduced in 8 rural emergency departments in two coastal health districts, comparing 2014 with 2019.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Virtual triage works best when paired with in-person follow-up capacity; on its own it does little for patients without reliable internet."
+  ],
+  "findings": [
+   {
+    "intervention": "virtual triage",
+    "metric": "low-acuity emergency department visits",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 12,
+    "population": "14 rural emergency departments in two coastal health districts",
+    "broader": "emergency departments across two coastal health districts",
+    "y1": 2014,
+    "y2": 2019
+   },
+   {
+    "intervention": "virtual triage",
+    "metric": "median time to first clinical contact",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 20,
+    "population": "5 community clinics in two coastal health districts",
+    "broader": "all primary care clinics in two coastal health districts",
+    "y1": 2014,
+    "y2": 2019
+   },
+   {
+    "intervention": "virtual triage",
+    "metric": "patients redirected to same-day primary care",
+    "unit": "%",
+    "direction": "increase",
+    "value": 23,
+    "population": "8 rural emergency departments in two coastal health districts",
+    "broader": "emergency departments across two coastal health districts",
+    "y1": 2014,
+    "y2": 2019
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "virtual_care-5",
+  "topic": "virtual_care",
+  "doc_type": "report",
+  "authors": [
+   "Fairbairn, K.",
+   "Novak, K."
+  ],
+  "year": 2023,
+  "title": "Can after-hours virtual visits reduce pressure on the system? An evaluation in Marlow Province",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines virtual emergency and primary care in Marlow Province.",
+   "We analysed administrative data from 33 sites between 2017 and 2022, comparing periods before and after after-hours virtual visits was introduced.",
+   "After-hours virtual visits reduced low-acuity emergency department visits by 14% in 7 rural emergency departments in Marlow Province (2017\u20132022).",
+   "We observed a 34% increase in patients redirected to same-day primary care after after-hours virtual visits was introduced in 13 rural emergency departments in Marlow Province, comparing 2017 with 2022.",
+   "Across 10 rural emergency departments in Marlow Province, after-hours virtual visits was associated with a 31 minutes reduction in median time to first clinical contact between 2017 and 2022.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that after-hours virtual visits should complement, not replace, local paramedic services, because the approach does little for patients without reliable internet."
+  ],
+  "findings": [
+   {
+    "intervention": "after-hours virtual visits",
+    "metric": "low-acuity emergency department visits",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 14,
+    "population": "7 rural emergency departments in Marlow Province",
+    "broader": "emergency departments across Marlow Province",
+    "y1": 2017,
+    "y2": 2022
+   },
+   {
+    "intervention": "after-hours virtual visits",
+    "metric": "patients redirected to same-day primary care",
+    "unit": "%",
+    "direction": "increase",
+    "value": 34,
+    "population": "13 rural emergency departments in Marlow Province",
+    "broader": "emergency departments across Marlow Province",
+    "y1": 2017,
+    "y2": 2022
+   },
+   {
+    "intervention": "after-hours virtual visits",
+    "metric": "median time to first clinical contact",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 31,
+    "population": "10 rural emergency departments in Marlow Province",
+    "broader": "emergency departments across Marlow Province",
+    "y1": 2017,
+    "y2": 2022
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "nurse_staffing-1",
+  "topic": "nurse_staffing",
+  "doc_type": "journal",
+  "authors": [
+   "Ingram, E."
+  ],
+  "year": 2021,
+  "title": "Can retention bonuses reduce pressure on the system? An evaluation in Eastern Shore Health Region",
+  "venue": "Canadian Review of Health Workforce Planning",
+  "sentences": [
+   "This study examines nursing workforce stability in the Eastern Shore Health Region.",
+   "We analysed administrative data from 6 sites between 2016 and 2020, comparing periods before and after retention bonuses was introduced.",
+   "Across 6 long-term care homes in the Eastern Shore Health Region, retention bonuses was associated with a 28% increase in vacant registered-nurse positions filled within 90 days between 2016 and 2020.",
+   "Retention bonuses reduced spending on agency (travel) nurses by 27% in 8 acute-care hospitals in the Eastern Shore Health Region (2016\u20132020).",
+   "We observed a 5% reduction in first-year nurse turnover after retention bonuses was introduced in 17 long-term care homes in the Eastern Shore Health Region, comparing 2016 with 2020.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Retention bonuses works best when paired with mentorship for new graduates; on its own it moves nurses between sites rather than adding new ones."
+  ],
+  "findings": [
+   {
+    "intervention": "retention bonuses",
+    "metric": "vacant registered-nurse positions filled within 90 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 28,
+    "population": "6 long-term care homes in the Eastern Shore Health Region",
+    "broader": "every care setting in the Eastern Shore Health Region",
+    "y1": 2016,
+    "y2": 2020
+   },
+   {
+    "intervention": "retention bonuses",
+    "metric": "spending on agency (travel) nurses",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 27,
+    "population": "8 acute-care hospitals in the Eastern Shore Health Region",
+    "broader": "hospitals across the Eastern Shore Health Region",
+    "y1": 2016,
+    "y2": 2020
+   },
+   {
+    "intervention": "retention bonuses",
+    "metric": "first-year nurse turnover",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 5,
+    "population": "17 long-term care homes in the Eastern Shore Health Region",
+    "broader": "every care setting in the Eastern Shore Health Region",
+    "y1": 2016,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "nurse_staffing-2",
+  "topic": "nurse_staffing",
+  "doc_type": "journal",
+  "authors": [
+   "Raghunathan, R."
+  ],
+  "year": 2020,
+  "title": "A provincial float pool and spending on agency (travel) nurses: evidence from Kestrel County",
+  "venue": "Atlantic Policy Studies",
+  "sentences": [
+   "This study examines nursing workforce stability in Kestrel County.",
+   "We analysed administrative data from 14 sites between 2015 and 2019, comparing periods before and after a provincial float pool was introduced.",
+   "A provincial float pool reduced spending on agency (travel) nurses by 12% in 16 long-term care homes in Kestrel County (2015\u20132019).",
+   "We observed a 13% reduction in first-year nurse turnover after a provincial float pool was introduced in 8 acute-care hospitals in Kestrel County, comparing 2015 with 2019.",
+   "Across 19 acute-care hospitals in Kestrel County, a provincial float pool was associated with a 9% increase in vacant registered-nurse positions filled within 90 days between 2015 and 2019.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that a provincial float pool should complement, not replace, mentorship for new graduates, because the approach fades once payments stop."
+  ],
+  "findings": [
+   {
+    "intervention": "a provincial float pool",
+    "metric": "spending on agency (travel) nurses",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 12,
+    "population": "16 long-term care homes in Kestrel County",
+    "broader": "every care setting in Kestrel County",
+    "y1": 2015,
+    "y2": 2019
+   },
+   {
+    "intervention": "a provincial float pool",
+    "metric": "first-year nurse turnover",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 13,
+    "population": "8 acute-care hospitals in Kestrel County",
+    "broader": "hospitals across Kestrel County",
+    "y1": 2015,
+    "y2": 2019
+   },
+   {
+    "intervention": "a provincial float pool",
+    "metric": "vacant registered-nurse positions filled within 90 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 9,
+    "population": "19 acute-care hospitals in Kestrel County",
+    "broader": "hospitals across Kestrel County",
+    "y1": 2015,
+    "y2": 2019
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "nurse_staffing-3",
+  "topic": "nurse_staffing",
+  "doc_type": "journal",
+  "authors": [
+   "Lindqvist, H."
+  ],
+  "year": 2016,
+  "title": "Can self-scheduling for nurses reduce pressure on the system? An evaluation in Eastern Shore Health Region",
+  "venue": "Northern Journal of Health Services Research",
+  "sentences": [
+   "This study examines nursing workforce stability in the Eastern Shore Health Region.",
+   "We analysed administrative data from 9 sites between 2014 and 2016, comparing periods before and after self-scheduling for nurses was introduced.",
+   "We observed a 21% increase in vacant registered-nurse positions filled within 90 days after self-scheduling for nurses was introduced in 14 long-term care homes in the Eastern Shore Health Region, comparing 2014 with 2016.",
+   "Across 12 long-term care homes in the Eastern Shore Health Region, self-scheduling for nurses was associated with an 11% reduction in first-year nurse turnover between 2014 and 2016.",
+   "Self-scheduling for nurses reduced spending on agency (travel) nurses by 22% in 13 acute-care hospitals in the Eastern Shore Health Region (2014\u20132016).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect self-scheduling for nurses to succeed without mentorship for new graduates, since it moves nurses between sites rather than adding new ones."
+  ],
+  "findings": [
+   {
+    "intervention": "self-scheduling for nurses",
+    "metric": "vacant registered-nurse positions filled within 90 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 21,
+    "population": "14 long-term care homes in the Eastern Shore Health Region",
+    "broader": "every care setting in the Eastern Shore Health Region",
+    "y1": 2014,
+    "y2": 2016
+   },
+   {
+    "intervention": "self-scheduling for nurses",
+    "metric": "first-year nurse turnover",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 11,
+    "population": "12 long-term care homes in the Eastern Shore Health Region",
+    "broader": "every care setting in the Eastern Shore Health Region",
+    "y1": 2014,
+    "y2": 2016
+   },
+   {
+    "intervention": "self-scheduling for nurses",
+    "metric": "spending on agency (travel) nurses",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 22,
+    "population": "13 acute-care hospitals in the Eastern Shore Health Region",
+    "broader": "hospitals across the Eastern Shore Health Region",
+    "y1": 2014,
+    "y2": 2016
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "nurse_staffing-4",
+  "topic": "nurse_staffing",
+  "doc_type": "report",
+  "authors": [
+   "Winslow, L."
+  ],
+  "year": 2016,
+  "title": "Retention bonuses and vacant registered-nurse positions filled within 90 days: evidence from Eastern Shore Health Region",
+  "venue": "Marlow Department of Health and Community Services",
+  "sentences": [
+   "This report examines nursing workforce stability in the Eastern Shore Health Region.",
+   "We analysed administrative data from 36 sites between 2011 and 2016, comparing periods before and after retention bonuses was introduced.",
+   "Across 13 long-term care homes in the Eastern Shore Health Region, retention bonuses was associated with a 26% increase in vacant registered-nurse positions filled within 90 days between 2011 and 2016.",
+   "Retention bonuses reduced spending on agency (travel) nurses by 16% in 19 long-term care homes in the Eastern Shore Health Region (2011\u20132016).",
+   "We observed a 13% reduction in first-year nurse turnover after retention bonuses was introduced in 17 long-term care homes in the Eastern Shore Health Region, comparing 2011 with 2016.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Retention bonuses works best when paired with mentorship for new graduates; on its own it fades once payments stop."
+  ],
+  "findings": [
+   {
+    "intervention": "retention bonuses",
+    "metric": "vacant registered-nurse positions filled within 90 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 26,
+    "population": "13 long-term care homes in the Eastern Shore Health Region",
+    "broader": "every care setting in the Eastern Shore Health Region",
+    "y1": 2011,
+    "y2": 2016
+   },
+   {
+    "intervention": "retention bonuses",
+    "metric": "spending on agency (travel) nurses",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 16,
+    "population": "19 long-term care homes in the Eastern Shore Health Region",
+    "broader": "every care setting in the Eastern Shore Health Region",
+    "y1": 2011,
+    "y2": 2016
+   },
+   {
+    "intervention": "retention bonuses",
+    "metric": "first-year nurse turnover",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 13,
+    "population": "17 long-term care homes in the Eastern Shore Health Region",
+    "broader": "every care setting in the Eastern Shore Health Region",
+    "y1": 2011,
+    "y2": 2016
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "nurse_staffing-5",
+  "topic": "nurse_staffing",
+  "doc_type": "report",
+  "authors": [
+   "Ballard, K."
+  ],
+  "year": 2017,
+  "title": "Effects of a provincial float pool on first-year nurse turnover: a regional evaluation",
+  "venue": "Marlow Department of Health and Community Services",
+  "sentences": [
+   "This report examines nursing workforce stability in Kestrel County.",
+   "We analysed administrative data from 25 sites between 2013 and 2016, comparing periods before and after a provincial float pool was introduced.",
+   "A provincial float pool reduced first-year nurse turnover by 7% in 8 acute-care hospitals in Kestrel County (2013\u20132016).",
+   "We observed a 17% reduction in spending on agency (travel) nurses after a provincial float pool was introduced in 11 acute-care hospitals in Kestrel County, comparing 2013 with 2016.",
+   "Across 13 long-term care homes in Kestrel County, a provincial float pool was associated with a 24% increase in vacant registered-nurse positions filled within 90 days between 2013 and 2016.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that a provincial float pool should complement, not replace, predictable scheduling, because the approach fades once payments stop."
+  ],
+  "findings": [
+   {
+    "intervention": "a provincial float pool",
+    "metric": "first-year nurse turnover",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 7,
+    "population": "8 acute-care hospitals in Kestrel County",
+    "broader": "hospitals across Kestrel County",
+    "y1": 2013,
+    "y2": 2016
+   },
+   {
+    "intervention": "a provincial float pool",
+    "metric": "spending on agency (travel) nurses",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 17,
+    "population": "11 acute-care hospitals in Kestrel County",
+    "broader": "hospitals across Kestrel County",
+    "y1": 2013,
+    "y2": 2016
+   },
+   {
+    "intervention": "a provincial float pool",
+    "metric": "vacant registered-nurse positions filled within 90 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 24,
+    "population": "13 long-term care homes in Kestrel County",
+    "broader": "every care setting in Kestrel County",
+    "y1": 2013,
+    "y2": 2016
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "rural_emergency-1",
+  "topic": "rural_emergency",
+  "doc_type": "journal",
+  "authors": [
+   "Ivanova, G."
+  ],
+  "year": 2017,
+  "title": "Effects of a regional on-call physician roster on days per year with full overnight coverage: a regional evaluation",
+  "venue": "Journal of Rural and Remote Care",
+  "sentences": [
+   "This study examines temporary closures of rural emergency departments in two coastal health districts.",
+   "We analysed administrative data from 28 sites between 2014 and 2017, comparing periods before and after a regional on-call physician roster was introduced.",
+   "Across 12 small emergency departments in two coastal health districts, a regional on-call physician roster was associated with a 15% increase in days per year with full overnight coverage between 2014 and 2017.",
+   "A regional on-call physician roster reduced hours of unplanned emergency department closure by 46% in 8 small emergency departments in two coastal health districts (2014\u20132017).",
+   "We observed a 25% reduction in ambulance transfers caused by closures after a regional on-call physician roster was introduced in 14 rural hospitals in two coastal health districts, comparing 2014 with 2017.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "A regional on-call physician roster works best when paired with stable nurse staffing; on its own it has not been tested in winter months."
+  ],
+  "findings": [
+   {
+    "intervention": "a regional on-call physician roster",
+    "metric": "days per year with full overnight coverage",
+    "unit": "%",
+    "direction": "increase",
+    "value": 15,
+    "population": "12 small emergency departments in two coastal health districts",
+    "broader": "emergency departments across two coastal health districts",
+    "y1": 2014,
+    "y2": 2017
+   },
+   {
+    "intervention": "a regional on-call physician roster",
+    "metric": "hours of unplanned emergency department closure",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 46,
+    "population": "8 small emergency departments in two coastal health districts",
+    "broader": "emergency departments across two coastal health districts",
+    "y1": 2014,
+    "y2": 2017
+   },
+   {
+    "intervention": "a regional on-call physician roster",
+    "metric": "ambulance transfers caused by closures",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 25,
+    "population": "14 rural hospitals in two coastal health districts",
+    "broader": "all rural hospitals in Canada",
+    "y1": 2014,
+    "y2": 2017
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "rural_emergency-2",
+  "topic": "rural_emergency",
+  "doc_type": "journal",
+  "authors": [
+   "Dunmore, C.",
+   "Tremblay, N.",
+   "Tremblay, M."
+  ],
+  "year": 2020,
+  "title": "Effects of virtual physician coverage overnight on days per year with full overnight coverage: a regional evaluation",
+  "venue": "Journal of Digital Health Operations",
+  "sentences": [
+   "This study examines temporary closures of rural emergency departments in the Eastern Shore Health Region.",
+   "We analysed administrative data from 25 sites between 2018 and 2020, comparing periods before and after virtual physician coverage overnight was introduced.",
+   "Virtual physician coverage overnight increased days per year with full overnight coverage by 22% in 8 rural hospitals in the Eastern Shore Health Region (2018\u20132020).",
+   "We observed a 37% reduction in hours of unplanned emergency department closure after virtual physician coverage overnight was introduced in 16 small emergency departments in the Eastern Shore Health Region, comparing 2018 with 2020.",
+   "Across 18 small emergency departments in the Eastern Shore Health Region, virtual physician coverage overnight was associated with a 13% reduction in ambulance transfers caused by closures between 2018 and 2020.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that virtual physician coverage overnight should complement, not replace, stable nurse staffing, because the approach has not been tested in winter months."
+  ],
+  "findings": [
+   {
+    "intervention": "virtual physician coverage overnight",
+    "metric": "days per year with full overnight coverage",
+    "unit": "%",
+    "direction": "increase",
+    "value": 22,
+    "population": "8 rural hospitals in the Eastern Shore Health Region",
+    "broader": "all rural hospitals in Canada",
+    "y1": 2018,
+    "y2": 2020
+   },
+   {
+    "intervention": "virtual physician coverage overnight",
+    "metric": "hours of unplanned emergency department closure",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 37,
+    "population": "16 small emergency departments in the Eastern Shore Health Region",
+    "broader": "emergency departments across the Eastern Shore Health Region",
+    "y1": 2018,
+    "y2": 2020
+   },
+   {
+    "intervention": "virtual physician coverage overnight",
+    "metric": "ambulance transfers caused by closures",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 13,
+    "population": "18 small emergency departments in the Eastern Shore Health Region",
+    "broader": "emergency departments across the Eastern Shore Health Region",
+    "y1": 2018,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "rural_emergency-3",
+  "topic": "rural_emergency",
+  "doc_type": "journal",
+  "authors": [
+   "Wojcik, N.",
+   "Fitzgerald, N.",
+   "Banerjee, J."
+  ],
+  "year": 2023,
+  "title": "A locum incentive program and ambulance transfers caused by closures: evidence from Kestrel County",
+  "venue": "Review of Public Sector Analytics",
+  "sentences": [
+   "This study examines temporary closures of rural emergency departments in Kestrel County.",
+   "We analysed administrative data from 5 sites between 2020 and 2022, comparing periods before and after a locum incentive program was introduced.",
+   "We observed a 31% reduction in ambulance transfers caused by closures after a locum incentive program was introduced in 14 small emergency departments in Kestrel County, comparing 2020 with 2022.",
+   "Across 8 rural hospitals in Kestrel County, a locum incentive program was associated with a 16% increase in days per year with full overnight coverage between 2020 and 2022.",
+   "A locum incentive program reduced hours of unplanned emergency department closure by 38% in 9 rural hospitals in Kestrel County (2020\u20132022).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect a locum incentive program to succeed without stable nurse staffing, since it has not been tested in winter months."
+  ],
+  "findings": [
+   {
+    "intervention": "a locum incentive program",
+    "metric": "ambulance transfers caused by closures",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 31,
+    "population": "14 small emergency departments in Kestrel County",
+    "broader": "emergency departments across Kestrel County",
+    "y1": 2020,
+    "y2": 2022
+   },
+   {
+    "intervention": "a locum incentive program",
+    "metric": "days per year with full overnight coverage",
+    "unit": "%",
+    "direction": "increase",
+    "value": 16,
+    "population": "8 rural hospitals in Kestrel County",
+    "broader": "all rural hospitals in Canada",
+    "y1": 2020,
+    "y2": 2022
+   },
+   {
+    "intervention": "a locum incentive program",
+    "metric": "hours of unplanned emergency department closure",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 38,
+    "population": "9 rural hospitals in Kestrel County",
+    "broader": "all rural hospitals in Canada",
+    "y1": 2020,
+    "y2": 2022
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "rural_emergency-4",
+  "topic": "rural_emergency",
+  "doc_type": "report",
+  "authors": [
+   "Larocque, T.",
+   "Nakashima, F."
+  ],
+  "year": 2017,
+  "title": "A regional on-call physician roster and hours of unplanned emergency department closure: evidence from Eastern Shore Health Region",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines temporary closures of rural emergency departments in the Eastern Shore Health Region.",
+   "We analysed administrative data from 34 sites between 2012 and 2016, comparing periods before and after a regional on-call physician roster was introduced.",
+   "Across 11 small emergency departments in the Eastern Shore Health Region, a regional on-call physician roster was associated with a 28% reduction in hours of unplanned emergency department closure between 2012 and 2016.",
+   "A regional on-call physician roster increased days per year with full overnight coverage by 26% in 13 small emergency departments in the Eastern Shore Health Region (2012\u20132016).",
+   "We observed a 14% reduction in ambulance transfers caused by closures after a regional on-call physician roster was introduced in 8 rural hospitals in the Eastern Shore Health Region, comparing 2012 with 2016.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "A regional on-call physician roster works best when paired with stable nurse staffing; on its own it has not been tested in winter months."
+  ],
+  "findings": [
+   {
+    "intervention": "a regional on-call physician roster",
+    "metric": "hours of unplanned emergency department closure",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 28,
+    "population": "11 small emergency departments in the Eastern Shore Health Region",
+    "broader": "emergency departments across the Eastern Shore Health Region",
+    "y1": 2012,
+    "y2": 2016
+   },
+   {
+    "intervention": "a regional on-call physician roster",
+    "metric": "days per year with full overnight coverage",
+    "unit": "%",
+    "direction": "increase",
+    "value": 26,
+    "population": "13 small emergency departments in the Eastern Shore Health Region",
+    "broader": "emergency departments across the Eastern Shore Health Region",
+    "y1": 2012,
+    "y2": 2016
+   },
+   {
+    "intervention": "a regional on-call physician roster",
+    "metric": "ambulance transfers caused by closures",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 14,
+    "population": "8 rural hospitals in the Eastern Shore Health Region",
+    "broader": "all rural hospitals in Canada",
+    "y1": 2012,
+    "y2": 2016
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "rural_emergency-5",
+  "topic": "rural_emergency",
+  "doc_type": "report",
+  "authors": [
+   "Ferreira, K.",
+   "Oyelaran, F."
+  ],
+  "year": 2018,
+  "title": "Can virtual physician coverage overnight reduce pressure on the system? An evaluation in Tamarack Health Region",
+  "venue": "Institute for Health System Performance",
+  "sentences": [
+   "This report examines temporary closures of rural emergency departments in the Tamarack Health Region.",
+   "We analysed administrative data from 28 sites between 2015 and 2018, comparing periods before and after virtual physician coverage overnight was introduced.",
+   "Virtual physician coverage overnight reduced hours of unplanned emergency department closure by 34% in 17 small emergency departments in the Tamarack Health Region (2015\u20132018).",
+   "We observed a 15% reduction in ambulance transfers caused by closures after virtual physician coverage overnight was introduced in 7 rural hospitals in the Tamarack Health Region, comparing 2015 with 2018.",
+   "Across 19 rural hospitals in the Tamarack Health Region, virtual physician coverage overnight was associated with a 20% increase in days per year with full overnight coverage between 2015 and 2018.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that virtual physician coverage overnight should complement, not replace, clear transfer agreements with regional centres, because the approach depends on a small number of willing physicians."
+  ],
+  "findings": [
+   {
+    "intervention": "virtual physician coverage overnight",
+    "metric": "hours of unplanned emergency department closure",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 34,
+    "population": "17 small emergency departments in the Tamarack Health Region",
+    "broader": "emergency departments across the Tamarack Health Region",
+    "y1": 2015,
+    "y2": 2018
+   },
+   {
+    "intervention": "virtual physician coverage overnight",
+    "metric": "ambulance transfers caused by closures",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 15,
+    "population": "7 rural hospitals in the Tamarack Health Region",
+    "broader": "all rural hospitals in Canada",
+    "y1": 2015,
+    "y2": 2018
+   },
+   {
+    "intervention": "virtual physician coverage overnight",
+    "metric": "days per year with full overnight coverage",
+    "unit": "%",
+    "direction": "increase",
+    "value": 20,
+    "population": "19 rural hospitals in the Tamarack Health Region",
+    "broader": "all rural hospitals in Canada",
+    "y1": 2015,
+    "y2": 2018
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "long_term_care-1",
+  "topic": "long_term_care",
+  "doc_type": "journal",
+  "authors": [
+   "Moreau, K."
+  ],
+  "year": 2024,
+  "title": "Effects of a minimum of four direct-care hours per resident on emergency transfers from long-term care: a regional evaluation",
+  "venue": "International Review of Care Delivery",
+  "sentences": [
+   "This study examines staffing and safety in long-term care in three northern health authorities.",
+   "We analysed administrative data from 9 sites between 2019 and 2023, comparing periods before and after a minimum of four direct-care hours per resident was introduced.",
+   "Across 19 long-term care homes in three northern health authorities, a minimum of four direct-care hours per resident was associated with a 15% reduction in emergency transfers from long-term care between 2019 and 2023.",
+   "A minimum of four direct-care hours per resident increased direct-care hours per resident per day by 15% in 3 long-term care homes in three northern health authorities (2019\u20132023).",
+   "We observed an 18% reduction in resident falls after a minimum of four direct-care hours per resident was introduced in 3 long-term care homes in three northern health authorities, comparing 2019 with 2023.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "A minimum of four direct-care hours per resident works best when paired with family involvement in care plans; on its own it was measured over a single year."
+  ],
+  "findings": [
+   {
+    "intervention": "a minimum of four direct-care hours per resident",
+    "metric": "emergency transfers from long-term care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 15,
+    "population": "19 long-term care homes in three northern health authorities",
+    "broader": "all long-term care homes in three northern health authorities",
+    "y1": 2019,
+    "y2": 2023
+   },
+   {
+    "intervention": "a minimum of four direct-care hours per resident",
+    "metric": "direct-care hours per resident per day",
+    "unit": "%",
+    "direction": "increase",
+    "value": 15,
+    "population": "3 long-term care homes in three northern health authorities",
+    "broader": "all long-term care homes in three northern health authorities",
+    "y1": 2019,
+    "y2": 2023
+   },
+   {
+    "intervention": "a minimum of four direct-care hours per resident",
+    "metric": "resident falls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 18,
+    "population": "3 long-term care homes in three northern health authorities",
+    "broader": "all long-term care homes in three northern health authorities",
+    "y1": 2019,
+    "y2": 2023
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "long_term_care-2",
+  "topic": "long_term_care",
+  "doc_type": "journal",
+  "authors": [
+   "Winslow, S.",
+   "Oyelaran, F.",
+   "Odum, K.",
+   "Jovanovic, B."
+  ],
+  "year": 2018,
+  "title": "Rethinking staffing and safety in long-term care: lessons from dedicated infection-control leads in two coastal health districts",
+  "venue": "Journal of Digital Health Operations",
+  "sentences": [
+   "This study examines staffing and safety in long-term care in two coastal health districts.",
+   "We analysed administrative data from 14 sites between 2013 and 2017, comparing periods before and after dedicated infection-control leads was introduced.",
+   "Dedicated infection-control leads reduced resident falls by 23% in 18 long-term care homes in two coastal health districts (2013\u20132017).",
+   "We observed a 12% increase in direct-care hours per resident per day after dedicated infection-control leads was introduced in 3 long-term care homes in two coastal health districts, comparing 2013 with 2017.",
+   "Across 17 municipally run homes in two coastal health districts, dedicated infection-control leads was associated with a 12% reduction in emergency transfers from long-term care between 2013 and 2017.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that dedicated infection-control leads should complement, not replace, stable staffing, because the approach was measured over a single year."
+  ],
+  "findings": [
+   {
+    "intervention": "dedicated infection-control leads",
+    "metric": "resident falls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 23,
+    "population": "18 long-term care homes in two coastal health districts",
+    "broader": "all long-term care homes in two coastal health districts",
+    "y1": 2013,
+    "y2": 2017
+   },
+   {
+    "intervention": "dedicated infection-control leads",
+    "metric": "direct-care hours per resident per day",
+    "unit": "%",
+    "direction": "increase",
+    "value": 12,
+    "population": "3 long-term care homes in two coastal health districts",
+    "broader": "all long-term care homes in two coastal health districts",
+    "y1": 2013,
+    "y2": 2017
+   },
+   {
+    "intervention": "dedicated infection-control leads",
+    "metric": "emergency transfers from long-term care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 12,
+    "population": "17 municipally run homes in two coastal health districts",
+    "broader": "long-term care homes nationally",
+    "y1": 2013,
+    "y2": 2017
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "long_term_care-3",
+  "topic": "long_term_care",
+  "doc_type": "journal",
+  "authors": [
+   "Grenier, K."
+  ],
+  "year": 2022,
+  "title": "A falls-prevention program and emergency transfers from long-term care: evidence from three northern health authorities",
+  "venue": "Journal of Digital Health Operations",
+  "sentences": [
+   "This study examines staffing and safety in long-term care in three northern health authorities.",
+   "We analysed administrative data from 31 sites between 2018 and 2022, comparing periods before and after a falls-prevention program was introduced.",
+   "We observed a 14% reduction in emergency transfers from long-term care after a falls-prevention program was introduced in 7 long-term care homes in three northern health authorities, comparing 2018 with 2022.",
+   "Across 16 long-term care homes in three northern health authorities, a falls-prevention program was associated with a 14% increase in direct-care hours per resident per day between 2018 and 2022.",
+   "A falls-prevention program reduced resident falls by 15% in 10 municipally run homes in three northern health authorities (2018\u20132022).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect a falls-prevention program to succeed without family involvement in care plans, since it excluded homes with recent outbreaks."
+  ],
+  "findings": [
+   {
+    "intervention": "a falls-prevention program",
+    "metric": "emergency transfers from long-term care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 14,
+    "population": "7 long-term care homes in three northern health authorities",
+    "broader": "all long-term care homes in three northern health authorities",
+    "y1": 2018,
+    "y2": 2022
+   },
+   {
+    "intervention": "a falls-prevention program",
+    "metric": "direct-care hours per resident per day",
+    "unit": "%",
+    "direction": "increase",
+    "value": 14,
+    "population": "16 long-term care homes in three northern health authorities",
+    "broader": "all long-term care homes in three northern health authorities",
+    "y1": 2018,
+    "y2": 2022
+   },
+   {
+    "intervention": "a falls-prevention program",
+    "metric": "resident falls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 15,
+    "population": "10 municipally run homes in three northern health authorities",
+    "broader": "long-term care homes nationally",
+    "y1": 2018,
+    "y2": 2022
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "long_term_care-4",
+  "topic": "long_term_care",
+  "doc_type": "report",
+  "authors": [
+   "MacInnis, C.",
+   "Brennan, M."
+  ],
+  "year": 2021,
+  "title": "Can a minimum of four direct-care hours per resident reduce pressure on the system? An evaluation in Marlow Province",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines staffing and safety in long-term care in Marlow Province.",
+   "We analysed administrative data from 9 sites between 2016 and 2020, comparing periods before and after a minimum of four direct-care hours per resident was introduced.",
+   "Across 17 long-term care homes in Marlow Province, a minimum of four direct-care hours per resident was associated with a 13% reduction in emergency transfers from long-term care between 2016 and 2020.",
+   "A minimum of four direct-care hours per resident reduced resident falls by 13% in 19 municipally run homes in Marlow Province (2016\u20132020).",
+   "We observed an 18% increase in direct-care hours per resident per day after a minimum of four direct-care hours per resident was introduced in 4 municipally run homes in Marlow Province, comparing 2016 with 2020.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "A minimum of four direct-care hours per resident works best when paired with stable staffing; on its own it was measured over a single year."
+  ],
+  "findings": [
+   {
+    "intervention": "a minimum of four direct-care hours per resident",
+    "metric": "emergency transfers from long-term care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 13,
+    "population": "17 long-term care homes in Marlow Province",
+    "broader": "all long-term care homes in Marlow Province",
+    "y1": 2016,
+    "y2": 2020
+   },
+   {
+    "intervention": "a minimum of four direct-care hours per resident",
+    "metric": "resident falls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 13,
+    "population": "19 municipally run homes in Marlow Province",
+    "broader": "long-term care homes nationally",
+    "y1": 2016,
+    "y2": 2020
+   },
+   {
+    "intervention": "a minimum of four direct-care hours per resident",
+    "metric": "direct-care hours per resident per day",
+    "unit": "%",
+    "direction": "increase",
+    "value": 18,
+    "population": "4 municipally run homes in Marlow Province",
+    "broader": "long-term care homes nationally",
+    "y1": 2016,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "long_term_care-5",
+  "topic": "long_term_care",
+  "doc_type": "report",
+  "authors": [
+   "Novak, J."
+  ],
+  "year": 2021,
+  "title": "Effects of dedicated infection-control leads on emergency transfers from long-term care: a regional evaluation",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines staffing and safety in long-term care in the Eastern Shore Health Region.",
+   "We analysed administrative data from 17 sites between 2015 and 2020, comparing periods before and after dedicated infection-control leads was introduced.",
+   "Dedicated infection-control leads reduced emergency transfers from long-term care by 20% in 14 municipally run homes in the Eastern Shore Health Region (2015\u20132020).",
+   "We observed a 12% reduction in resident falls after dedicated infection-control leads was introduced in 9 municipally run homes in the Eastern Shore Health Region, comparing 2015 with 2020.",
+   "Across 13 municipally run homes in the Eastern Shore Health Region, dedicated infection-control leads was associated with a 20% increase in direct-care hours per resident per day between 2015 and 2020.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that dedicated infection-control leads should complement, not replace, family involvement in care plans, because the approach excluded homes with recent outbreaks."
+  ],
+  "findings": [
+   {
+    "intervention": "dedicated infection-control leads",
+    "metric": "emergency transfers from long-term care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 20,
+    "population": "14 municipally run homes in the Eastern Shore Health Region",
+    "broader": "long-term care homes nationally",
+    "y1": 2015,
+    "y2": 2020
+   },
+   {
+    "intervention": "dedicated infection-control leads",
+    "metric": "resident falls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 12,
+    "population": "9 municipally run homes in the Eastern Shore Health Region",
+    "broader": "long-term care homes nationally",
+    "y1": 2015,
+    "y2": 2020
+   },
+   {
+    "intervention": "dedicated infection-control leads",
+    "metric": "direct-care hours per resident per day",
+    "unit": "%",
+    "direction": "increase",
+    "value": 20,
+    "population": "13 municipally run homes in the Eastern Shore Health Region",
+    "broader": "long-term care homes nationally",
+    "y1": 2015,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "surgical_wait-1",
+  "topic": "surgical_wait",
+  "doc_type": "journal",
+  "authors": [
+   "Tolliver, M.",
+   "Vasquez, H.",
+   "Grenier, K.",
+   "Ostrowski, J."
+  ],
+  "year": 2020,
+  "title": "Effects of single-entry referral for hip and knee surgery on cancelled surgeries: a regional evaluation",
+  "venue": "Northern Journal of Health Services Research",
+  "sentences": [
+   "This study examines wait times for scheduled surgery in three northern health authorities.",
+   "We analysed administrative data from 37 sites between 2017 and 2020, comparing periods before and after single-entry referral for hip and knee surgery was introduced.",
+   "Across patients at 8 hospitals in three northern health authorities, single-entry referral for hip and knee surgery was associated with a 12% reduction in cancelled surgeries between 2017 and 2020.",
+   "Single-entry referral for hip and knee surgery reduced median wait from referral to surgery by 67 days in patients at 11 hospitals in three northern health authorities (2017\u20132020).",
+   "We observed a 10% increase in patients treated within the clinical benchmark after single-entry referral for hip and knee surgery was introduced in patients at 4 hospitals in three northern health authorities, comparing 2017 with 2020.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Single-entry referral for hip and knee surgery works best when paired with dedicated anaesthesia staff; on its own it did not change total surgical volume."
+  ],
+  "findings": [
+   {
+    "intervention": "single-entry referral for hip and knee surgery",
+    "metric": "cancelled surgeries",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 12,
+    "population": "patients at 8 hospitals in three northern health authorities",
+    "broader": "all surgical patients in three northern health authorities",
+    "y1": 2017,
+    "y2": 2020
+   },
+   {
+    "intervention": "single-entry referral for hip and knee surgery",
+    "metric": "median wait from referral to surgery",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 67,
+    "population": "patients at 11 hospitals in three northern health authorities",
+    "broader": "all surgical patients in three northern health authorities",
+    "y1": 2017,
+    "y2": 2020
+   },
+   {
+    "intervention": "single-entry referral for hip and knee surgery",
+    "metric": "patients treated within the clinical benchmark",
+    "unit": "%",
+    "direction": "increase",
+    "value": 10,
+    "population": "patients at 4 hospitals in three northern health authorities",
+    "broader": "all surgical patients in three northern health authorities",
+    "y1": 2017,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "surgical_wait-2",
+  "topic": "surgical_wait",
+  "doc_type": "journal",
+  "authors": [
+   "Ferreira, K.",
+   "Nwosu, R."
+  ],
+  "year": 2023,
+  "title": "A centralized surgical waitlist and cancelled surgeries: evidence from Marlow Province",
+  "venue": "International Review of Care Delivery",
+  "sentences": [
+   "This study examines wait times for scheduled surgery in Marlow Province.",
+   "We analysed administrative data from 25 sites between 2019 and 2023, comparing periods before and after a centralized surgical waitlist was introduced.",
+   "A centralized surgical waitlist reduced cancelled surgeries by 8% in 18 orthopaedic programs in Marlow Province (2019\u20132023).",
+   "We observed a 9% increase in patients treated within the clinical benchmark after a centralized surgical waitlist was introduced in 12 orthopaedic programs in Marlow Province, comparing 2019 with 2023.",
+   "Across patients at 12 hospitals in Marlow Province, a centralized surgical waitlist was associated with a 23 days reduction in median wait from referral to surgery between 2019 and 2023.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that a centralized surgical waitlist should complement, not replace, dedicated anaesthesia staff, because the approach was limited to elective orthopaedic cases."
+  ],
+  "findings": [
+   {
+    "intervention": "a centralized surgical waitlist",
+    "metric": "cancelled surgeries",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 8,
+    "population": "18 orthopaedic programs in Marlow Province",
+    "broader": "surgical programs across Canada",
+    "y1": 2019,
+    "y2": 2023
+   },
+   {
+    "intervention": "a centralized surgical waitlist",
+    "metric": "patients treated within the clinical benchmark",
+    "unit": "%",
+    "direction": "increase",
+    "value": 9,
+    "population": "12 orthopaedic programs in Marlow Province",
+    "broader": "surgical programs across Canada",
+    "y1": 2019,
+    "y2": 2023
+   },
+   {
+    "intervention": "a centralized surgical waitlist",
+    "metric": "median wait from referral to surgery",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 23,
+    "population": "patients at 12 hospitals in Marlow Province",
+    "broader": "all surgical patients in Marlow Province",
+    "y1": 2019,
+    "y2": 2023
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "surgical_wait-3",
+  "topic": "surgical_wait",
+  "doc_type": "journal",
+  "authors": [
+   "Raghunathan, K.",
+   "Tremblay, N.",
+   "Oyelaran, N."
+  ],
+  "year": 2020,
+  "title": "Evening operating-room blocks and median wait from referral to surgery: evidence from two coastal health districts",
+  "venue": "Journal of Rural and Remote Care",
+  "sentences": [
+   "This study examines wait times for scheduled surgery in two coastal health districts.",
+   "We analysed administrative data from 13 sites between 2016 and 2019, comparing periods before and after evening operating-room blocks was introduced.",
+   "We observed an 88 days reduction in median wait from referral to surgery after evening operating-room blocks was introduced in 9 orthopaedic programs in two coastal health districts, comparing 2016 with 2019.",
+   "Across patients at 9 hospitals in two coastal health districts, evening operating-room blocks was associated with a 19% reduction in cancelled surgeries between 2016 and 2019.",
+   "Evening operating-room blocks increased patients treated within the clinical benchmark by 24% in 12 orthopaedic programs in two coastal health districts (2016\u20132019).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect evening operating-room blocks to succeed without enough post-operative beds, since it was limited to elective orthopaedic cases."
+  ],
+  "findings": [
+   {
+    "intervention": "evening operating-room blocks",
+    "metric": "median wait from referral to surgery",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 88,
+    "population": "9 orthopaedic programs in two coastal health districts",
+    "broader": "surgical programs across Canada",
+    "y1": 2016,
+    "y2": 2019
+   },
+   {
+    "intervention": "evening operating-room blocks",
+    "metric": "cancelled surgeries",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 19,
+    "population": "patients at 9 hospitals in two coastal health districts",
+    "broader": "all surgical patients in two coastal health districts",
+    "y1": 2016,
+    "y2": 2019
+   },
+   {
+    "intervention": "evening operating-room blocks",
+    "metric": "patients treated within the clinical benchmark",
+    "unit": "%",
+    "direction": "increase",
+    "value": 24,
+    "population": "12 orthopaedic programs in two coastal health districts",
+    "broader": "surgical programs across Canada",
+    "y1": 2016,
+    "y2": 2019
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "surgical_wait-4",
+  "topic": "surgical_wait",
+  "doc_type": "report",
+  "authors": [
+   "Fitzgerald, N."
+  ],
+  "year": 2016,
+  "title": "Single-entry referral for hip and knee surgery and median wait from referral to surgery: evidence from Tamarack Health Region",
+  "venue": "Office of the Auditor General of Marlow Province",
+  "sentences": [
+   "This report examines wait times for scheduled surgery in the Tamarack Health Region.",
+   "We analysed administrative data from 33 sites between 2011 and 2016, comparing periods before and after single-entry referral for hip and knee surgery was introduced.",
+   "Across 17 orthopaedic programs in the Tamarack Health Region, single-entry referral for hip and knee surgery was associated with a 47 days reduction in median wait from referral to surgery between 2011 and 2016.",
+   "Single-entry referral for hip and knee surgery increased patients treated within the clinical benchmark by 9% in patients at 16 hospitals in the Tamarack Health Region (2011\u20132016).",
+   "We observed an 8% reduction in cancelled surgeries after single-entry referral for hip and knee surgery was introduced in patients at 6 hospitals in the Tamarack Health Region, comparing 2011 with 2016.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Single-entry referral for hip and knee surgery works best when paired with enough post-operative beds; on its own it was limited to elective orthopaedic cases."
+  ],
+  "findings": [
+   {
+    "intervention": "single-entry referral for hip and knee surgery",
+    "metric": "median wait from referral to surgery",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 47,
+    "population": "17 orthopaedic programs in the Tamarack Health Region",
+    "broader": "surgical programs across Canada",
+    "y1": 2011,
+    "y2": 2016
+   },
+   {
+    "intervention": "single-entry referral for hip and knee surgery",
+    "metric": "patients treated within the clinical benchmark",
+    "unit": "%",
+    "direction": "increase",
+    "value": 9,
+    "population": "patients at 16 hospitals in the Tamarack Health Region",
+    "broader": "all surgical patients in the Tamarack Health Region",
+    "y1": 2011,
+    "y2": 2016
+   },
+   {
+    "intervention": "single-entry referral for hip and knee surgery",
+    "metric": "cancelled surgeries",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 8,
+    "population": "patients at 6 hospitals in the Tamarack Health Region",
+    "broader": "all surgical patients in the Tamarack Health Region",
+    "y1": 2011,
+    "y2": 2016
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "surgical_wait-5",
+  "topic": "surgical_wait",
+  "doc_type": "report",
+  "authors": [
+   "Lindqvist, H.",
+   "Moreau, K."
+  ],
+  "year": 2023,
+  "title": "A centralized surgical waitlist and patients treated within the clinical benchmark: evidence from three northern health authorities",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines wait times for scheduled surgery in three northern health authorities.",
+   "We analysed administrative data from 13 sites between 2019 and 2023, comparing periods before and after a centralized surgical waitlist was introduced.",
+   "A centralized surgical waitlist increased patients treated within the clinical benchmark by 22% in patients at 9 hospitals in three northern health authorities (2019\u20132023).",
+   "We observed a 28 days reduction in median wait from referral to surgery after a centralized surgical waitlist was introduced in 11 orthopaedic programs in three northern health authorities, comparing 2019 with 2023.",
+   "Across patients at 10 hospitals in three northern health authorities, a centralized surgical waitlist was associated with a 7% reduction in cancelled surgeries between 2019 and 2023.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that a centralized surgical waitlist should complement, not replace, dedicated anaesthesia staff, because the approach did not change total surgical volume."
+  ],
+  "findings": [
+   {
+    "intervention": "a centralized surgical waitlist",
+    "metric": "patients treated within the clinical benchmark",
+    "unit": "%",
+    "direction": "increase",
+    "value": 22,
+    "population": "patients at 9 hospitals in three northern health authorities",
+    "broader": "all surgical patients in three northern health authorities",
+    "y1": 2019,
+    "y2": 2023
+   },
+   {
+    "intervention": "a centralized surgical waitlist",
+    "metric": "median wait from referral to surgery",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 28,
+    "population": "11 orthopaedic programs in three northern health authorities",
+    "broader": "surgical programs across Canada",
+    "y1": 2019,
+    "y2": 2023
+   },
+   {
+    "intervention": "a centralized surgical waitlist",
+    "metric": "cancelled surgeries",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 7,
+    "population": "patients at 10 hospitals in three northern health authorities",
+    "broader": "all surgical patients in three northern health authorities",
+    "y1": 2019,
+    "y2": 2023
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "mental_health-1",
+  "topic": "mental_health",
+  "doc_type": "journal",
+  "authors": [
+   "Oyelaran, F.",
+   "Ferreira, K.",
+   "Sorensen, E."
+  ],
+  "year": 2017,
+  "title": "Effects of stepped-care single-session therapy on clients reporting improved functioning at 30 days: a regional evaluation",
+  "venue": "Health Systems Evaluation Quarterly",
+  "sentences": [
+   "This study examines access to community mental health services in Marlow Province.",
+   "We analysed administrative data from 35 sites between 2011 and 2016, comparing periods before and after stepped-care single-session therapy was introduced.",
+   "Across clients of 9 community clinics in Marlow Province, stepped-care single-session therapy was associated with a 24% increase in clients reporting improved functioning at 30 days between 2011 and 2016.",
+   "Stepped-care single-session therapy reduced wait time for a first counselling appointment by 40 days in 8 youth service sites in Marlow Province (2011\u20132016).",
+   "We observed a 24% reduction in repeat crisis-line calls after stepped-care single-session therapy was introduced in 7 youth service sites in Marlow Province, comparing 2011 with 2016.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Stepped-care single-session therapy works best when paired with access to longer-term therapy; on its own it relied on self-reported outcomes."
+  ],
+  "findings": [
+   {
+    "intervention": "stepped-care single-session therapy",
+    "metric": "clients reporting improved functioning at 30 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 24,
+    "population": "clients of 9 community clinics in Marlow Province",
+    "broader": "everyone seeking mental health care in Marlow Province",
+    "y1": 2011,
+    "y2": 2016
+   },
+   {
+    "intervention": "stepped-care single-session therapy",
+    "metric": "wait time for a first counselling appointment",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 40,
+    "population": "8 youth service sites in Marlow Province",
+    "broader": "youth services across Canada",
+    "y1": 2011,
+    "y2": 2016
+   },
+   {
+    "intervention": "stepped-care single-session therapy",
+    "metric": "repeat crisis-line calls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 24,
+    "population": "7 youth service sites in Marlow Province",
+    "broader": "youth services across Canada",
+    "y1": 2011,
+    "y2": 2016
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "mental_health-2",
+  "topic": "mental_health",
+  "doc_type": "journal",
+  "authors": [
+   "MacInnis, C."
+  ],
+  "year": 2021,
+  "title": "Walk-in counselling and clients reporting improved functioning at 30 days: evidence from two coastal health districts",
+  "venue": "Review of Public Sector Analytics",
+  "sentences": [
+   "This study examines access to community mental health services in two coastal health districts.",
+   "We analysed administrative data from 36 sites between 2018 and 2020, comparing periods before and after walk-in counselling was introduced.",
+   "Walk-in counselling increased clients reporting improved functioning at 30 days by 17% in 8 youth service sites in two coastal health districts (2018\u20132020).",
+   "We observed a 13 days reduction in wait time for a first counselling appointment after walk-in counselling was introduced in 10 youth service sites in two coastal health districts, comparing 2018 with 2020.",
+   "Across clients of 10 community clinics in two coastal health districts, walk-in counselling was associated with an 11% reduction in repeat crisis-line calls between 2018 and 2020.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that walk-in counselling should complement, not replace, access to longer-term therapy, because the approach lost a third of clients to follow-up."
+  ],
+  "findings": [
+   {
+    "intervention": "walk-in counselling",
+    "metric": "clients reporting improved functioning at 30 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 17,
+    "population": "8 youth service sites in two coastal health districts",
+    "broader": "youth services across Canada",
+    "y1": 2018,
+    "y2": 2020
+   },
+   {
+    "intervention": "walk-in counselling",
+    "metric": "wait time for a first counselling appointment",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 13,
+    "population": "10 youth service sites in two coastal health districts",
+    "broader": "youth services across Canada",
+    "y1": 2018,
+    "y2": 2020
+   },
+   {
+    "intervention": "walk-in counselling",
+    "metric": "repeat crisis-line calls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 11,
+    "population": "clients of 10 community clinics in two coastal health districts",
+    "broader": "everyone seeking mental health care in two coastal health districts",
+    "y1": 2018,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "mental_health-3",
+  "topic": "mental_health",
+  "doc_type": "journal",
+  "authors": [
+   "Sorensen, L."
+  ],
+  "year": 2024,
+  "title": "Rethinking access to community mental health services: lessons from peer-support navigators in two coastal health districts",
+  "venue": "International Review of Care Delivery",
+  "sentences": [
+   "This study examines access to community mental health services in two coastal health districts.",
+   "We analysed administrative data from 5 sites between 2021 and 2023, comparing periods before and after peer-support navigators was introduced.",
+   "We observed a 48 days reduction in wait time for a first counselling appointment after peer-support navigators was introduced in clients of 14 community clinics in two coastal health districts, comparing 2021 with 2023.",
+   "Across 10 youth service sites in two coastal health districts, peer-support navigators was associated with a 28% increase in clients reporting improved functioning at 30 days between 2021 and 2023.",
+   "Peer-support navigators reduced repeat crisis-line calls by 18% in clients of 12 community clinics in two coastal health districts (2021\u20132023).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect peer-support navigators to succeed without access to longer-term therapy, since it lost a third of clients to follow-up."
+  ],
+  "findings": [
+   {
+    "intervention": "peer-support navigators",
+    "metric": "wait time for a first counselling appointment",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 48,
+    "population": "clients of 14 community clinics in two coastal health districts",
+    "broader": "everyone seeking mental health care in two coastal health districts",
+    "y1": 2021,
+    "y2": 2023
+   },
+   {
+    "intervention": "peer-support navigators",
+    "metric": "clients reporting improved functioning at 30 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 28,
+    "population": "10 youth service sites in two coastal health districts",
+    "broader": "youth services across Canada",
+    "y1": 2021,
+    "y2": 2023
+   },
+   {
+    "intervention": "peer-support navigators",
+    "metric": "repeat crisis-line calls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 18,
+    "population": "clients of 12 community clinics in two coastal health districts",
+    "broader": "everyone seeking mental health care in two coastal health districts",
+    "y1": 2021,
+    "y2": 2023
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "mental_health-4",
+  "topic": "mental_health",
+  "doc_type": "report",
+  "authors": [
+   "Quintero, H.",
+   "Winslow, S."
+  ],
+  "year": 2016,
+  "title": "Stepped-care single-session therapy and repeat crisis-line calls: evidence from Kestrel County",
+  "venue": "Marlow Department of Health and Community Services",
+  "sentences": [
+   "This report examines access to community mental health services in Kestrel County.",
+   "We analysed administrative data from 38 sites between 2013 and 2015, comparing periods before and after stepped-care single-session therapy was introduced.",
+   "Across 15 youth service sites in Kestrel County, stepped-care single-session therapy was associated with a 22% reduction in repeat crisis-line calls between 2013 and 2015.",
+   "Stepped-care single-session therapy increased clients reporting improved functioning at 30 days by 13% in 8 youth service sites in Kestrel County (2013\u20132015).",
+   "We observed a 56 days reduction in wait time for a first counselling appointment after stepped-care single-session therapy was introduced in clients of 19 community clinics in Kestrel County, comparing 2013 with 2015.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Stepped-care single-session therapy works best when paired with access to longer-term therapy; on its own it lost a third of clients to follow-up."
+  ],
+  "findings": [
+   {
+    "intervention": "stepped-care single-session therapy",
+    "metric": "repeat crisis-line calls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 22,
+    "population": "15 youth service sites in Kestrel County",
+    "broader": "youth services across Canada",
+    "y1": 2013,
+    "y2": 2015
+   },
+   {
+    "intervention": "stepped-care single-session therapy",
+    "metric": "clients reporting improved functioning at 30 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 13,
+    "population": "8 youth service sites in Kestrel County",
+    "broader": "youth services across Canada",
+    "y1": 2013,
+    "y2": 2015
+   },
+   {
+    "intervention": "stepped-care single-session therapy",
+    "metric": "wait time for a first counselling appointment",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 56,
+    "population": "clients of 19 community clinics in Kestrel County",
+    "broader": "everyone seeking mental health care in Kestrel County",
+    "y1": 2013,
+    "y2": 2015
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "mental_health-5",
+  "topic": "mental_health",
+  "doc_type": "report",
+  "authors": [
+   "Odum, K."
+  ],
+  "year": 2024,
+  "title": "Walk-in counselling in practice: a 3-year review of wait time for a first counselling appointment in three northern health authorities",
+  "venue": "Institute for Health System Performance",
+  "sentences": [
+   "This report examines access to community mental health services in three northern health authorities.",
+   "We analysed administrative data from 21 sites between 2021 and 2024, comparing periods before and after walk-in counselling was introduced.",
+   "Walk-in counselling reduced wait time for a first counselling appointment by 33 days in clients of 4 community clinics in three northern health authorities (2021\u20132024).",
+   "We observed a 19% reduction in repeat crisis-line calls after walk-in counselling was introduced in clients of 4 community clinics in three northern health authorities, comparing 2021 with 2024.",
+   "Across 17 youth service sites in three northern health authorities, walk-in counselling was associated with a 26% increase in clients reporting improved functioning at 30 days between 2021 and 2024.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that walk-in counselling should complement, not replace, warm handoffs to primary care, because the approach relied on self-reported outcomes."
+  ],
+  "findings": [
+   {
+    "intervention": "walk-in counselling",
+    "metric": "wait time for a first counselling appointment",
+    "unit": "days",
+    "direction": "decrease",
+    "value": 33,
+    "population": "clients of 4 community clinics in three northern health authorities",
+    "broader": "everyone seeking mental health care in three northern health authorities",
+    "y1": 2021,
+    "y2": 2024
+   },
+   {
+    "intervention": "walk-in counselling",
+    "metric": "repeat crisis-line calls",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 19,
+    "population": "clients of 4 community clinics in three northern health authorities",
+    "broader": "everyone seeking mental health care in three northern health authorities",
+    "y1": 2021,
+    "y2": 2024
+   },
+   {
+    "intervention": "walk-in counselling",
+    "metric": "clients reporting improved functioning at 30 days",
+    "unit": "%",
+    "direction": "increase",
+    "value": 26,
+    "population": "17 youth service sites in three northern health authorities",
+    "broader": "youth services across Canada",
+    "y1": 2021,
+    "y2": 2024
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "primary_care-1",
+  "topic": "primary_care",
+  "doc_type": "journal",
+  "authors": [
+   "Ingram, E.",
+   "Ivanova, G."
+  ],
+  "year": 2020,
+  "title": "Can team-based family practice reduce pressure on the system? An evaluation in Kestrel County",
+  "venue": "Journal of Digital Health Operations",
+  "sentences": [
+   "This study examines attaching patients to a primary care provider in Kestrel County.",
+   "We analysed administrative data from 13 sites between 2016 and 2019, comparing periods before and after team-based family practice was introduced.",
+   "Across residents of 3 communities in Kestrel County, team-based family practice was associated with a 10% reduction in emergency visits for conditions treatable in primary care between 2016 and 2019.",
+   "Team-based family practice reduced residents without a family doctor or nurse practitioner by 31% in residents of 3 communities in Kestrel County (2016\u20132019).",
+   "We observed a 28% increase in patients seen within seven days of asking after team-based family practice was introduced in patients of 16 family practices in Kestrel County, comparing 2016 with 2019.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Team-based family practice works best when paired with enough clinic space; on its own it drew clinicians from neighbouring regions."
+  ],
+  "findings": [
+   {
+    "intervention": "team-based family practice",
+    "metric": "emergency visits for conditions treatable in primary care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 10,
+    "population": "residents of 3 communities in Kestrel County",
+    "broader": "residents across Kestrel County",
+    "y1": 2016,
+    "y2": 2019
+   },
+   {
+    "intervention": "team-based family practice",
+    "metric": "residents without a family doctor or nurse practitioner",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 31,
+    "population": "residents of 3 communities in Kestrel County",
+    "broader": "residents across Kestrel County",
+    "y1": 2016,
+    "y2": 2019
+   },
+   {
+    "intervention": "team-based family practice",
+    "metric": "patients seen within seven days of asking",
+    "unit": "%",
+    "direction": "increase",
+    "value": 28,
+    "population": "patients of 16 family practices in Kestrel County",
+    "broader": "patients nationally",
+    "y1": 2016,
+    "y2": 2019
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "primary_care-2",
+  "topic": "primary_care",
+  "doc_type": "journal",
+  "authors": [
+   "Marchetti, K.",
+   "Raghunathan, K."
+  ],
+  "year": 2022,
+  "title": "A central patient registry and residents without a family doctor or nurse practitioner: evidence from Marlow Province",
+  "venue": "Review of Public Sector Analytics",
+  "sentences": [
+   "This study examines attaching patients to a primary care provider in Marlow Province.",
+   "We analysed administrative data from 36 sites between 2018 and 2022, comparing periods before and after a central patient registry was introduced.",
+   "A central patient registry reduced residents without a family doctor or nurse practitioner by 22% in residents of 17 communities in Marlow Province (2018\u20132022).",
+   "We observed an 11% increase in patients seen within seven days of asking after a central patient registry was introduced in residents of 14 communities in Marlow Province, comparing 2018 with 2022.",
+   "Across residents of 10 communities in Marlow Province, a central patient registry was associated with a 16% reduction in emergency visits for conditions treatable in primary care between 2018 and 2022.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that a central patient registry should complement, not replace, enough clinic space, because the approach took two years to show effects."
+  ],
+  "findings": [
+   {
+    "intervention": "a central patient registry",
+    "metric": "residents without a family doctor or nurse practitioner",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 22,
+    "population": "residents of 17 communities in Marlow Province",
+    "broader": "residents across Marlow Province",
+    "y1": 2018,
+    "y2": 2022
+   },
+   {
+    "intervention": "a central patient registry",
+    "metric": "patients seen within seven days of asking",
+    "unit": "%",
+    "direction": "increase",
+    "value": 11,
+    "population": "residents of 14 communities in Marlow Province",
+    "broader": "residents across Marlow Province",
+    "y1": 2018,
+    "y2": 2022
+   },
+   {
+    "intervention": "a central patient registry",
+    "metric": "emergency visits for conditions treatable in primary care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 16,
+    "population": "residents of 10 communities in Marlow Province",
+    "broader": "residents across Marlow Province",
+    "y1": 2018,
+    "y2": 2022
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "primary_care-3",
+  "topic": "primary_care",
+  "doc_type": "journal",
+  "authors": [
+   "Moreau, L.",
+   "Fairbairn, K."
+  ],
+  "year": 2019,
+  "title": "Rethinking attaching patients to a primary care provider: lessons from nurse-practitioner-led clinics in Eastern Shore Health Region",
+  "venue": "Review of Public Sector Analytics",
+  "sentences": [
+   "This study examines attaching patients to a primary care provider in the Eastern Shore Health Region.",
+   "We analysed administrative data from 8 sites between 2015 and 2018, comparing periods before and after nurse-practitioner-led clinics was introduced.",
+   "We observed a 21% reduction in emergency visits for conditions treatable in primary care after nurse-practitioner-led clinics was introduced in residents of 5 communities in the Eastern Shore Health Region, comparing 2015 with 2018.",
+   "Across patients of 7 family practices in the Eastern Shore Health Region, nurse-practitioner-led clinics was associated with an 11% reduction in residents without a family doctor or nurse practitioner between 2015 and 2018.",
+   "Nurse-practitioner-led clinics increased patients seen within seven days of asking by 18% in patients of 13 family practices in the Eastern Shore Health Region (2015\u20132018).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect nurse-practitioner-led clinics to succeed without enough clinic space, since it drew clinicians from neighbouring regions."
+  ],
+  "findings": [
+   {
+    "intervention": "nurse-practitioner-led clinics",
+    "metric": "emergency visits for conditions treatable in primary care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 21,
+    "population": "residents of 5 communities in the Eastern Shore Health Region",
+    "broader": "residents across the Eastern Shore Health Region",
+    "y1": 2015,
+    "y2": 2018
+   },
+   {
+    "intervention": "nurse-practitioner-led clinics",
+    "metric": "residents without a family doctor or nurse practitioner",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 11,
+    "population": "patients of 7 family practices in the Eastern Shore Health Region",
+    "broader": "patients nationally",
+    "y1": 2015,
+    "y2": 2018
+   },
+   {
+    "intervention": "nurse-practitioner-led clinics",
+    "metric": "patients seen within seven days of asking",
+    "unit": "%",
+    "direction": "increase",
+    "value": 18,
+    "population": "patients of 13 family practices in the Eastern Shore Health Region",
+    "broader": "patients nationally",
+    "y1": 2015,
+    "y2": 2018
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "primary_care-4",
+  "topic": "primary_care",
+  "doc_type": "report",
+  "authors": [
+   "Brennan, M.",
+   "Fitzgerald, S."
+  ],
+  "year": 2016,
+  "title": "Rethinking attaching patients to a primary care provider: lessons from team-based family practice in Eastern Shore Health Region",
+  "venue": "Marlow Department of Health and Community Services",
+  "sentences": [
+   "This report examines attaching patients to a primary care provider in the Eastern Shore Health Region.",
+   "We analysed administrative data from 39 sites between 2011 and 2015, comparing periods before and after team-based family practice was introduced.",
+   "Across residents of 14 communities in the Eastern Shore Health Region, team-based family practice was associated with a 28% reduction in residents without a family doctor or nurse practitioner between 2011 and 2015.",
+   "Team-based family practice reduced emergency visits for conditions treatable in primary care by 15% in residents of 14 communities in the Eastern Shore Health Region (2011\u20132015).",
+   "We observed a 22% increase in patients seen within seven days of asking after team-based family practice was introduced in residents of 18 communities in the Eastern Shore Health Region, comparing 2011 with 2015.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Team-based family practice works best when paired with shared electronic records; on its own it drew clinicians from neighbouring regions."
+  ],
+  "findings": [
+   {
+    "intervention": "team-based family practice",
+    "metric": "residents without a family doctor or nurse practitioner",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 28,
+    "population": "residents of 14 communities in the Eastern Shore Health Region",
+    "broader": "residents across the Eastern Shore Health Region",
+    "y1": 2011,
+    "y2": 2015
+   },
+   {
+    "intervention": "team-based family practice",
+    "metric": "emergency visits for conditions treatable in primary care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 15,
+    "population": "residents of 14 communities in the Eastern Shore Health Region",
+    "broader": "residents across the Eastern Shore Health Region",
+    "y1": 2011,
+    "y2": 2015
+   },
+   {
+    "intervention": "team-based family practice",
+    "metric": "patients seen within seven days of asking",
+    "unit": "%",
+    "direction": "increase",
+    "value": 22,
+    "population": "residents of 18 communities in the Eastern Shore Health Region",
+    "broader": "residents across the Eastern Shore Health Region",
+    "y1": 2011,
+    "y2": 2015
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "primary_care-5",
+  "topic": "primary_care",
+  "doc_type": "report",
+  "authors": [
+   "Wojcik, G.",
+   "Dunmore, C."
+  ],
+  "year": 2021,
+  "title": "Rethinking attaching patients to a primary care provider: lessons from a central patient registry in three northern health authorities",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines attaching patients to a primary care provider in three northern health authorities.",
+   "We analysed administrative data from 22 sites between 2018 and 2021, comparing periods before and after a central patient registry was introduced.",
+   "A central patient registry increased patients seen within seven days of asking by 16% in residents of 17 communities in three northern health authorities (2018\u20132021).",
+   "We observed a 15% reduction in residents without a family doctor or nurse practitioner after a central patient registry was introduced in residents of 9 communities in three northern health authorities, comparing 2018 with 2021.",
+   "Across residents of 8 communities in three northern health authorities, a central patient registry was associated with a 20% reduction in emergency visits for conditions treatable in primary care between 2018 and 2021.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that a central patient registry should complement, not replace, enough clinic space, because the approach took two years to show effects."
+  ],
+  "findings": [
+   {
+    "intervention": "a central patient registry",
+    "metric": "patients seen within seven days of asking",
+    "unit": "%",
+    "direction": "increase",
+    "value": 16,
+    "population": "residents of 17 communities in three northern health authorities",
+    "broader": "residents across three northern health authorities",
+    "y1": 2018,
+    "y2": 2021
+   },
+   {
+    "intervention": "a central patient registry",
+    "metric": "residents without a family doctor or nurse practitioner",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 15,
+    "population": "residents of 9 communities in three northern health authorities",
+    "broader": "residents across three northern health authorities",
+    "y1": 2018,
+    "y2": 2021
+   },
+   {
+    "intervention": "a central patient registry",
+    "metric": "emergency visits for conditions treatable in primary care",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 20,
+    "population": "residents of 8 communities in three northern health authorities",
+    "broader": "residents across three northern health authorities",
+    "y1": 2018,
+    "y2": 2021
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "recruitment-1",
+  "topic": "recruitment",
+  "doc_type": "journal",
+  "authors": [
+   "Ferreira, B.",
+   "Moreau, L.",
+   "Grenier, H.",
+   "Fairbairn, K."
+  ],
+  "year": 2018,
+  "title": "Return-of-service agreements and physicians still practising in the region after three years: evidence from three northern health authorities",
+  "venue": "Northern Journal of Health Services Research",
+  "sentences": [
+   "This study examines recruiting and keeping clinicians in rural areas in three northern health authorities.",
+   "We analysed administrative data from 24 sites between 2014 and 2018, comparing periods before and after return-of-service agreements was introduced.",
+   "Across graduates of 9 training sites in three northern health authorities, return-of-service agreements was associated with a 22% increase in physicians still practising in the region after three years between 2014 and 2018.",
+   "Return-of-service agreements reduced months to fill a rural physician vacancy by 16% in 10 rural communities in three northern health authorities (2014\u20132018).",
+   "We observed a 10% reduction in reliance on short-term locums after return-of-service agreements was introduced in 7 rural communities in three northern health authorities, comparing 2014 with 2018.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Return-of-service agreements works best when paired with spousal employment support; on its own it was popular only with early-career physicians."
+  ],
+  "findings": [
+   {
+    "intervention": "return-of-service agreements",
+    "metric": "physicians still practising in the region after three years",
+    "unit": "%",
+    "direction": "increase",
+    "value": 22,
+    "population": "graduates of 9 training sites in three northern health authorities",
+    "broader": "all medical graduates in three northern health authorities",
+    "y1": 2014,
+    "y2": 2018
+   },
+   {
+    "intervention": "return-of-service agreements",
+    "metric": "months to fill a rural physician vacancy",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 16,
+    "population": "10 rural communities in three northern health authorities",
+    "broader": "rural communities across Canada",
+    "y1": 2014,
+    "y2": 2018
+   },
+   {
+    "intervention": "return-of-service agreements",
+    "metric": "reliance on short-term locums",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 10,
+    "population": "7 rural communities in three northern health authorities",
+    "broader": "rural communities across Canada",
+    "y1": 2014,
+    "y2": 2018
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "recruitment-2",
+  "topic": "recruitment",
+  "doc_type": "journal",
+  "authors": [
+   "Winslow, S.",
+   "Ostrowski, J.",
+   "Dunmore, C.",
+   "Wojcik, N."
+  ],
+  "year": 2017,
+  "title": "Can relocation grants reduce pressure on the system? An evaluation in two coastal health districts",
+  "venue": "Northern Journal of Health Services Research",
+  "sentences": [
+   "This study examines recruiting and keeping clinicians in rural areas in two coastal health districts.",
+   "We analysed administrative data from 15 sites between 2015 and 2017, comparing periods before and after relocation grants was introduced.",
+   "Relocation grants reduced reliance on short-term locums by 20% in 5 rural communities in two coastal health districts (2015\u20132017).",
+   "We observed a 23% increase in physicians still practising in the region after three years after relocation grants was introduced in 8 rural communities in two coastal health districts, comparing 2015 with 2017.",
+   "Across graduates of 18 training sites in two coastal health districts, relocation grants was associated with a 39% reduction in months to fill a rural physician vacancy between 2015 and 2017.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that relocation grants should complement, not replace, spousal employment support, because the approach was popular only with early-career physicians."
+  ],
+  "findings": [
+   {
+    "intervention": "relocation grants",
+    "metric": "reliance on short-term locums",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 20,
+    "population": "5 rural communities in two coastal health districts",
+    "broader": "rural communities across Canada",
+    "y1": 2015,
+    "y2": 2017
+   },
+   {
+    "intervention": "relocation grants",
+    "metric": "physicians still practising in the region after three years",
+    "unit": "%",
+    "direction": "increase",
+    "value": 23,
+    "population": "8 rural communities in two coastal health districts",
+    "broader": "rural communities across Canada",
+    "y1": 2015,
+    "y2": 2017
+   },
+   {
+    "intervention": "relocation grants",
+    "metric": "months to fill a rural physician vacancy",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 39,
+    "population": "graduates of 18 training sites in two coastal health districts",
+    "broader": "all medical graduates in two coastal health districts",
+    "y1": 2015,
+    "y2": 2017
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "recruitment-3",
+  "topic": "recruitment",
+  "doc_type": "journal",
+  "authors": [
+   "Ballard, M."
+  ],
+  "year": 2016,
+  "title": "A rural training stream for residents and physicians still practising in the region after three years: evidence from Marlow Province",
+  "venue": "Atlantic Policy Studies",
+  "sentences": [
+   "This study examines recruiting and keeping clinicians in rural areas in Marlow Province.",
+   "We analysed administrative data from 34 sites between 2014 and 2016, comparing periods before and after a rural training stream for residents was introduced.",
+   "We observed a 32% increase in physicians still practising in the region after three years after a rural training stream for residents was introduced in graduates of 9 training sites in Marlow Province, comparing 2014 with 2016.",
+   "Across 6 rural communities in Marlow Province, a rural training stream for residents was associated with a 19% reduction in months to fill a rural physician vacancy between 2014 and 2016.",
+   "A rural training stream for residents reduced reliance on short-term locums by 23% in graduates of 9 training sites in Marlow Province (2014\u20132016).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect a rural training stream for residents to succeed without spousal employment support, since it mostly delayed departures rather than preventing them."
+  ],
+  "findings": [
+   {
+    "intervention": "a rural training stream for residents",
+    "metric": "physicians still practising in the region after three years",
+    "unit": "%",
+    "direction": "increase",
+    "value": 32,
+    "population": "graduates of 9 training sites in Marlow Province",
+    "broader": "all medical graduates in Marlow Province",
+    "y1": 2014,
+    "y2": 2016
+   },
+   {
+    "intervention": "a rural training stream for residents",
+    "metric": "months to fill a rural physician vacancy",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 19,
+    "population": "6 rural communities in Marlow Province",
+    "broader": "rural communities across Canada",
+    "y1": 2014,
+    "y2": 2016
+   },
+   {
+    "intervention": "a rural training stream for residents",
+    "metric": "reliance on short-term locums",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 23,
+    "population": "graduates of 9 training sites in Marlow Province",
+    "broader": "all medical graduates in Marlow Province",
+    "y1": 2014,
+    "y2": 2016
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "recruitment-4",
+  "topic": "recruitment",
+  "doc_type": "report",
+  "authors": [
+   "Marchetti, K.",
+   "Winslow, L."
+  ],
+  "year": 2024,
+  "title": "Return-of-service agreements and reliance on short-term locums: evidence from three northern health authorities",
+  "venue": "Institute for Health System Performance",
+  "sentences": [
+   "This report examines recruiting and keeping clinicians in rural areas in three northern health authorities.",
+   "We analysed administrative data from 38 sites between 2020 and 2024, comparing periods before and after return-of-service agreements was introduced.",
+   "Across 15 rural communities in three northern health authorities, return-of-service agreements was associated with a 28% reduction in reliance on short-term locums between 2020 and 2024.",
+   "Return-of-service agreements reduced months to fill a rural physician vacancy by 31% in graduates of 14 training sites in three northern health authorities (2020\u20132024).",
+   "We observed an 18% increase in physicians still practising in the region after three years after return-of-service agreements was introduced in graduates of 9 training sites in three northern health authorities, comparing 2020 with 2024.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Return-of-service agreements works best when paired with protected time off; on its own it mostly delayed departures rather than preventing them."
+  ],
+  "findings": [
+   {
+    "intervention": "return-of-service agreements",
+    "metric": "reliance on short-term locums",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 28,
+    "population": "15 rural communities in three northern health authorities",
+    "broader": "rural communities across Canada",
+    "y1": 2020,
+    "y2": 2024
+   },
+   {
+    "intervention": "return-of-service agreements",
+    "metric": "months to fill a rural physician vacancy",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 31,
+    "population": "graduates of 14 training sites in three northern health authorities",
+    "broader": "all medical graduates in three northern health authorities",
+    "y1": 2020,
+    "y2": 2024
+   },
+   {
+    "intervention": "return-of-service agreements",
+    "metric": "physicians still practising in the region after three years",
+    "unit": "%",
+    "direction": "increase",
+    "value": 18,
+    "population": "graduates of 9 training sites in three northern health authorities",
+    "broader": "all medical graduates in three northern health authorities",
+    "y1": 2020,
+    "y2": 2024
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "recruitment-5",
+  "topic": "recruitment",
+  "doc_type": "report",
+  "authors": [
+   "Novak, S."
+  ],
+  "year": 2023,
+  "title": "Effects of relocation grants on months to fill a rural physician vacancy: a regional evaluation",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines recruiting and keeping clinicians in rural areas in Kestrel County.",
+   "We analysed administrative data from 21 sites between 2019 and 2023, comparing periods before and after relocation grants was introduced.",
+   "Relocation grants reduced months to fill a rural physician vacancy by 30% in 4 rural communities in Kestrel County (2019\u20132023).",
+   "We observed a 26% reduction in reliance on short-term locums after relocation grants was introduced in 19 rural communities in Kestrel County, comparing 2019 with 2023.",
+   "Across graduates of 5 training sites in Kestrel County, relocation grants was associated with a 10% increase in physicians still practising in the region after three years between 2019 and 2023.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that relocation grants should complement, not replace, protected time off, because the approach was popular only with early-career physicians."
+  ],
+  "findings": [
+   {
+    "intervention": "relocation grants",
+    "metric": "months to fill a rural physician vacancy",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 30,
+    "population": "4 rural communities in Kestrel County",
+    "broader": "rural communities across Canada",
+    "y1": 2019,
+    "y2": 2023
+   },
+   {
+    "intervention": "relocation grants",
+    "metric": "reliance on short-term locums",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 26,
+    "population": "19 rural communities in Kestrel County",
+    "broader": "rural communities across Canada",
+    "y1": 2019,
+    "y2": 2023
+   },
+   {
+    "intervention": "relocation grants",
+    "metric": "physicians still practising in the region after three years",
+    "unit": "%",
+    "direction": "increase",
+    "value": 10,
+    "population": "graduates of 5 training sites in Kestrel County",
+    "broader": "all medical graduates in Kestrel County",
+    "y1": 2019,
+    "y2": 2023
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "paramedicine-1",
+  "topic": "paramedicine",
+  "doc_type": "journal",
+  "authors": [
+   "Raghunathan, R."
+  ],
+  "year": 2023,
+  "title": "Dedicated offload nurses and ambulance offload time: evidence from two coastal health districts",
+  "venue": "Health Systems Evaluation Quarterly",
+  "sentences": [
+   "This study examines ambulance offload delays at hospitals in two coastal health districts.",
+   "We analysed administrative data from 7 sites between 2018 and 2023, comparing periods before and after dedicated offload nurses was introduced.",
+   "Across 8 urban emergency departments in two coastal health districts, dedicated offload nurses was associated with a 62 minutes reduction in ambulance offload time between 2018 and 2023.",
+   "Dedicated offload nurses increased calls answered within the response-time target by 5% in 14 urban emergency departments in two coastal health districts (2018\u20132023).",
+   "We observed a 44% reduction in hours of paramedic time lost to offload after dedicated offload nurses was introduced in 19 hospitals in two coastal health districts, comparing 2018 with 2023.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Dedicated offload nurses works best when paired with inpatient bed flow; on its own it moved the delay inside the emergency department."
+  ],
+  "findings": [
+   {
+    "intervention": "dedicated offload nurses",
+    "metric": "ambulance offload time",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 62,
+    "population": "8 urban emergency departments in two coastal health districts",
+    "broader": "emergency departments across Canada",
+    "y1": 2018,
+    "y2": 2023
+   },
+   {
+    "intervention": "dedicated offload nurses",
+    "metric": "calls answered within the response-time target",
+    "unit": "%",
+    "direction": "increase",
+    "value": 5,
+    "population": "14 urban emergency departments in two coastal health districts",
+    "broader": "emergency departments across Canada",
+    "y1": 2018,
+    "y2": 2023
+   },
+   {
+    "intervention": "dedicated offload nurses",
+    "metric": "hours of paramedic time lost to offload",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 44,
+    "population": "19 hospitals in two coastal health districts",
+    "broader": "every hospital in two coastal health districts",
+    "y1": 2018,
+    "y2": 2023
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "paramedicine-2",
+  "topic": "paramedicine",
+  "doc_type": "journal",
+  "authors": [
+   "Ivanova, G.",
+   "Sorensen, L.",
+   "Banerjee, J."
+  ],
+  "year": 2021,
+  "title": "Effects of a fit-to-sit protocol on calls answered within the response-time target: a regional evaluation",
+  "venue": "Atlantic Policy Studies",
+  "sentences": [
+   "This study examines ambulance offload delays at hospitals in two coastal health districts.",
+   "We analysed administrative data from 30 sites between 2016 and 2020, comparing periods before and after a fit-to-sit protocol was introduced.",
+   "A fit-to-sit protocol increased calls answered within the response-time target by 8% in 14 urban emergency departments in two coastal health districts (2016\u20132020).",
+   "We observed a 22% reduction in hours of paramedic time lost to offload after a fit-to-sit protocol was introduced in 6 hospitals in two coastal health districts, comparing 2016 with 2020.",
+   "Across 7 urban emergency departments in two coastal health districts, a fit-to-sit protocol was associated with a 44 minutes reduction in ambulance offload time between 2016 and 2020.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that a fit-to-sit protocol should complement, not replace, inpatient bed flow, because the approach moved the delay inside the emergency department."
+  ],
+  "findings": [
+   {
+    "intervention": "a fit-to-sit protocol",
+    "metric": "calls answered within the response-time target",
+    "unit": "%",
+    "direction": "increase",
+    "value": 8,
+    "population": "14 urban emergency departments in two coastal health districts",
+    "broader": "emergency departments across Canada",
+    "y1": 2016,
+    "y2": 2020
+   },
+   {
+    "intervention": "a fit-to-sit protocol",
+    "metric": "hours of paramedic time lost to offload",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 22,
+    "population": "6 hospitals in two coastal health districts",
+    "broader": "every hospital in two coastal health districts",
+    "y1": 2016,
+    "y2": 2020
+   },
+   {
+    "intervention": "a fit-to-sit protocol",
+    "metric": "ambulance offload time",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 44,
+    "population": "7 urban emergency departments in two coastal health districts",
+    "broader": "emergency departments across Canada",
+    "y1": 2016,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "paramedicine-3",
+  "topic": "paramedicine",
+  "doc_type": "journal",
+  "authors": [
+   "Grenier, L.",
+   "Tremblay, N.",
+   "Winslow, S.",
+   "Okafor, H."
+  ],
+  "year": 2018,
+  "title": "Real-time bed tracking and hours of paramedic time lost to offload: evidence from Eastern Shore Health Region",
+  "venue": "Northern Journal of Health Services Research",
+  "sentences": [
+   "This study examines ambulance offload delays at hospitals in the Eastern Shore Health Region.",
+   "We analysed administrative data from 37 sites between 2014 and 2017, comparing periods before and after real-time bed tracking was introduced.",
+   "We observed a 27% reduction in hours of paramedic time lost to offload after real-time bed tracking was introduced in 12 urban emergency departments in the Eastern Shore Health Region, comparing 2014 with 2017.",
+   "Across 19 urban emergency departments in the Eastern Shore Health Region, real-time bed tracking was associated with a 15% increase in calls answered within the response-time target between 2014 and 2017.",
+   "Real-time bed tracking reduced ambulance offload time by 34 minutes in 8 hospitals in the Eastern Shore Health Region (2014\u20132017).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect real-time bed tracking to succeed without community paramedicine, since it moved the delay inside the emergency department."
+  ],
+  "findings": [
+   {
+    "intervention": "real-time bed tracking",
+    "metric": "hours of paramedic time lost to offload",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 27,
+    "population": "12 urban emergency departments in the Eastern Shore Health Region",
+    "broader": "emergency departments across Canada",
+    "y1": 2014,
+    "y2": 2017
+   },
+   {
+    "intervention": "real-time bed tracking",
+    "metric": "calls answered within the response-time target",
+    "unit": "%",
+    "direction": "increase",
+    "value": 15,
+    "population": "19 urban emergency departments in the Eastern Shore Health Region",
+    "broader": "emergency departments across Canada",
+    "y1": 2014,
+    "y2": 2017
+   },
+   {
+    "intervention": "real-time bed tracking",
+    "metric": "ambulance offload time",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 34,
+    "population": "8 hospitals in the Eastern Shore Health Region",
+    "broader": "every hospital in the Eastern Shore Health Region",
+    "y1": 2014,
+    "y2": 2017
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "paramedicine-4",
+  "topic": "paramedicine",
+  "doc_type": "report",
+  "authors": [
+   "Wojcik, W.",
+   "Moreau, K."
+  ],
+  "year": 2017,
+  "title": "Dedicated offload nurses in practice: a 5-year review of ambulance offload time in three northern health authorities",
+  "venue": "Office of the Auditor General of Marlow Province",
+  "sentences": [
+   "This report examines ambulance offload delays at hospitals in three northern health authorities.",
+   "We analysed administrative data from 13 sites between 2012 and 2017, comparing periods before and after dedicated offload nurses was introduced.",
+   "Across 6 hospitals in three northern health authorities, dedicated offload nurses was associated with a 16 minutes reduction in ambulance offload time between 2012 and 2017.",
+   "Dedicated offload nurses increased calls answered within the response-time target by 6% in 10 hospitals in three northern health authorities (2012\u20132017).",
+   "We observed a 32% reduction in hours of paramedic time lost to offload after dedicated offload nurses was introduced in 14 urban emergency departments in three northern health authorities, comparing 2012 with 2017.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Dedicated offload nurses works best when paired with inpatient bed flow; on its own it was not sustained during respiratory season."
+  ],
+  "findings": [
+   {
+    "intervention": "dedicated offload nurses",
+    "metric": "ambulance offload time",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 16,
+    "population": "6 hospitals in three northern health authorities",
+    "broader": "every hospital in three northern health authorities",
+    "y1": 2012,
+    "y2": 2017
+   },
+   {
+    "intervention": "dedicated offload nurses",
+    "metric": "calls answered within the response-time target",
+    "unit": "%",
+    "direction": "increase",
+    "value": 6,
+    "population": "10 hospitals in three northern health authorities",
+    "broader": "every hospital in three northern health authorities",
+    "y1": 2012,
+    "y2": 2017
+   },
+   {
+    "intervention": "dedicated offload nurses",
+    "metric": "hours of paramedic time lost to offload",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 32,
+    "population": "14 urban emergency departments in three northern health authorities",
+    "broader": "emergency departments across Canada",
+    "y1": 2012,
+    "y2": 2017
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "paramedicine-5",
+  "topic": "paramedicine",
+  "doc_type": "report",
+  "authors": [
+   "Ferreira, B.",
+   "Sorensen, G."
+  ],
+  "year": 2020,
+  "title": "A fit-to-sit protocol in practice: a 2-year review of calls answered within the response-time target in three northern health authorities",
+  "venue": "Kestrel Policy Centre",
+  "sentences": [
+   "This report examines ambulance offload delays at hospitals in three northern health authorities.",
+   "We analysed administrative data from 26 sites between 2017 and 2019, comparing periods before and after a fit-to-sit protocol was introduced.",
+   "A fit-to-sit protocol increased calls answered within the response-time target by 7% in 4 urban emergency departments in three northern health authorities (2017\u20132019).",
+   "We observed a 61 minutes reduction in ambulance offload time after a fit-to-sit protocol was introduced in 5 urban emergency departments in three northern health authorities, comparing 2017 with 2019.",
+   "Across 11 urban emergency departments in three northern health authorities, a fit-to-sit protocol was associated with a 28% reduction in hours of paramedic time lost to offload between 2017 and 2019.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that a fit-to-sit protocol should complement, not replace, community paramedicine, because the approach was not sustained during respiratory season."
+  ],
+  "findings": [
+   {
+    "intervention": "a fit-to-sit protocol",
+    "metric": "calls answered within the response-time target",
+    "unit": "%",
+    "direction": "increase",
+    "value": 7,
+    "population": "4 urban emergency departments in three northern health authorities",
+    "broader": "emergency departments across Canada",
+    "y1": 2017,
+    "y2": 2019
+   },
+   {
+    "intervention": "a fit-to-sit protocol",
+    "metric": "ambulance offload time",
+    "unit": "minutes",
+    "direction": "decrease",
+    "value": 61,
+    "population": "5 urban emergency departments in three northern health authorities",
+    "broader": "emergency departments across Canada",
+    "y1": 2017,
+    "y2": 2019
+   },
+   {
+    "intervention": "a fit-to-sit protocol",
+    "metric": "hours of paramedic time lost to offload",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 28,
+    "population": "11 urban emergency departments in three northern health authorities",
+    "broader": "emergency departments across Canada",
+    "y1": 2017,
+    "y2": 2019
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "digital_records-1",
+  "topic": "digital_records",
+  "doc_type": "journal",
+  "authors": [
+   "Esposito, G."
+  ],
+  "year": 2017,
+  "title": "A provincial shared health record in practice: a 2-year review of duplicate laboratory tests in three northern health authorities",
+  "venue": "Canadian Review of Health Workforce Planning",
+  "sentences": [
+   "This study examines shared electronic health records in three northern health authorities.",
+   "We analysed administrative data from 28 sites between 2015 and 2017, comparing periods before and after a provincial shared health record was introduced.",
+   "Across clinicians in 15 regions of three northern health authorities, a provincial shared health record was associated with a 15% reduction in duplicate laboratory tests between 2015 and 2017.",
+   "A provincial shared health record reduced referrals returned as incomplete by 51% in 7 hospitals and clinics in three northern health authorities (2015\u20132017).",
+   "We observed a 17% increase in clinicians using the record at least weekly after a provincial shared health record was introduced in 12 hospitals and clinics in three northern health authorities, comparing 2015 with 2017.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "A provincial shared health record works best when paired with training time for clinicians; on its own it excluded private clinics."
+  ],
+  "findings": [
+   {
+    "intervention": "a provincial shared health record",
+    "metric": "duplicate laboratory tests",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 15,
+    "population": "clinicians in 15 regions of three northern health authorities",
+    "broader": "clinicians across three northern health authorities",
+    "y1": 2015,
+    "y2": 2017
+   },
+   {
+    "intervention": "a provincial shared health record",
+    "metric": "referrals returned as incomplete",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 51,
+    "population": "7 hospitals and clinics in three northern health authorities",
+    "broader": "all health providers in Canada",
+    "y1": 2015,
+    "y2": 2017
+   },
+   {
+    "intervention": "a provincial shared health record",
+    "metric": "clinicians using the record at least weekly",
+    "unit": "%",
+    "direction": "increase",
+    "value": 17,
+    "population": "12 hospitals and clinics in three northern health authorities",
+    "broader": "all health providers in Canada",
+    "y1": 2015,
+    "y2": 2017
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "digital_records-2",
+  "topic": "digital_records",
+  "doc_type": "journal",
+  "authors": [
+   "Ballard, M.",
+   "Novak, S.",
+   "Fairbairn, K.",
+   "Sorensen, G."
+  ],
+  "year": 2022,
+  "title": "Effects of e-referral on duplicate laboratory tests: a regional evaluation",
+  "venue": "Review of Public Sector Analytics",
+  "sentences": [
+   "This study examines shared electronic health records in the Tamarack Health Region.",
+   "We analysed administrative data from 32 sites between 2016 and 2021, comparing periods before and after e-referral was introduced.",
+   "E-referral reduced duplicate laboratory tests by 17% in clinicians in 16 regions of the Tamarack Health Region (2016\u20132021).",
+   "We observed a 43% reduction in referrals returned as incomplete after e-referral was introduced in 9 hospitals and clinics in the Tamarack Health Region, comparing 2016 with 2021.",
+   "Across 15 hospitals and clinics in the Tamarack Health Region, e-referral was associated with a 39% increase in clinicians using the record at least weekly between 2016 and 2021.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that e-referral should complement, not replace, training time for clinicians, because the approach counted logins rather than clinical use."
+  ],
+  "findings": [
+   {
+    "intervention": "e-referral",
+    "metric": "duplicate laboratory tests",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 17,
+    "population": "clinicians in 16 regions of the Tamarack Health Region",
+    "broader": "clinicians across the Tamarack Health Region",
+    "y1": 2016,
+    "y2": 2021
+   },
+   {
+    "intervention": "e-referral",
+    "metric": "referrals returned as incomplete",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 43,
+    "population": "9 hospitals and clinics in the Tamarack Health Region",
+    "broader": "all health providers in Canada",
+    "y1": 2016,
+    "y2": 2021
+   },
+   {
+    "intervention": "e-referral",
+    "metric": "clinicians using the record at least weekly",
+    "unit": "%",
+    "direction": "increase",
+    "value": 39,
+    "population": "15 hospitals and clinics in the Tamarack Health Region",
+    "broader": "all health providers in Canada",
+    "y1": 2016,
+    "y2": 2021
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "digital_records-3",
+  "topic": "digital_records",
+  "doc_type": "journal",
+  "authors": [
+   "Odum, K."
+  ],
+  "year": 2024,
+  "title": "Electronic lab result sharing and clinicians using the record at least weekly: evidence from Marlow Province",
+  "venue": "Health Systems Evaluation Quarterly",
+  "sentences": [
+   "This study examines shared electronic health records in Marlow Province.",
+   "We analysed administrative data from 25 sites between 2020 and 2024, comparing periods before and after electronic lab result sharing was introduced.",
+   "We observed a 35% increase in clinicians using the record at least weekly after electronic lab result sharing was introduced in clinicians in 7 regions of Marlow Province, comparing 2020 with 2024.",
+   "Across 13 hospitals and clinics in Marlow Province, electronic lab result sharing was associated with a 25% reduction in duplicate laboratory tests between 2020 and 2024.",
+   "Electronic lab result sharing reduced referrals returned as incomplete by 28% in 10 hospitals and clinics in Marlow Province (2020\u20132024).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect electronic lab result sharing to succeed without single sign-on, since it counted logins rather than clinical use."
+  ],
+  "findings": [
+   {
+    "intervention": "electronic lab result sharing",
+    "metric": "clinicians using the record at least weekly",
+    "unit": "%",
+    "direction": "increase",
+    "value": 35,
+    "population": "clinicians in 7 regions of Marlow Province",
+    "broader": "clinicians across Marlow Province",
+    "y1": 2020,
+    "y2": 2024
+   },
+   {
+    "intervention": "electronic lab result sharing",
+    "metric": "duplicate laboratory tests",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 25,
+    "population": "13 hospitals and clinics in Marlow Province",
+    "broader": "all health providers in Canada",
+    "y1": 2020,
+    "y2": 2024
+   },
+   {
+    "intervention": "electronic lab result sharing",
+    "metric": "referrals returned as incomplete",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 28,
+    "population": "10 hospitals and clinics in Marlow Province",
+    "broader": "all health providers in Canada",
+    "y1": 2020,
+    "y2": 2024
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "digital_records-4",
+  "topic": "digital_records",
+  "doc_type": "report",
+  "authors": [
+   "Pemberton, R.",
+   "Hollis, E."
+  ],
+  "year": 2019,
+  "title": "Can a provincial shared health record reduce pressure on the system? An evaluation in two coastal health districts",
+  "venue": "Office of the Auditor General of Marlow Province",
+  "sentences": [
+   "This report examines shared electronic health records in two coastal health districts.",
+   "We analysed administrative data from 27 sites between 2016 and 2019, comparing periods before and after a provincial shared health record was introduced.",
+   "Across clinicians in 8 regions of two coastal health districts, a provincial shared health record was associated with a 36% increase in clinicians using the record at least weekly between 2016 and 2019.",
+   "A provincial shared health record reduced referrals returned as incomplete by 31% in 18 hospitals and clinics in two coastal health districts (2016\u20132019).",
+   "We observed an 11% reduction in duplicate laboratory tests after a provincial shared health record was introduced in 7 hospitals and clinics in two coastal health districts, comparing 2016 with 2019.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "A provincial shared health record works best when paired with single sign-on; on its own it counted logins rather than clinical use."
+  ],
+  "findings": [
+   {
+    "intervention": "a provincial shared health record",
+    "metric": "clinicians using the record at least weekly",
+    "unit": "%",
+    "direction": "increase",
+    "value": 36,
+    "population": "clinicians in 8 regions of two coastal health districts",
+    "broader": "clinicians across two coastal health districts",
+    "y1": 2016,
+    "y2": 2019
+   },
+   {
+    "intervention": "a provincial shared health record",
+    "metric": "referrals returned as incomplete",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 31,
+    "population": "18 hospitals and clinics in two coastal health districts",
+    "broader": "all health providers in Canada",
+    "y1": 2016,
+    "y2": 2019
+   },
+   {
+    "intervention": "a provincial shared health record",
+    "metric": "duplicate laboratory tests",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 11,
+    "population": "7 hospitals and clinics in two coastal health districts",
+    "broader": "all health providers in Canada",
+    "y1": 2016,
+    "y2": 2019
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "digital_records-5",
+  "topic": "digital_records",
+  "doc_type": "report",
+  "authors": [
+   "Ivanova, G."
+  ],
+  "year": 2024,
+  "title": "Effects of e-referral on referrals returned as incomplete: a regional evaluation",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines shared electronic health records in Kestrel County.",
+   "We analysed administrative data from 29 sites between 2020 and 2023, comparing periods before and after e-referral was introduced.",
+   "E-referral reduced referrals returned as incomplete by 44% in 5 hospitals and clinics in Kestrel County (2020\u20132023).",
+   "We observed a 29% increase in clinicians using the record at least weekly after e-referral was introduced in clinicians in 16 regions of Kestrel County, comparing 2020 with 2023.",
+   "Across clinicians in 19 regions of Kestrel County, e-referral was associated with a 25% reduction in duplicate laboratory tests between 2020 and 2023.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that e-referral should complement, not replace, training time for clinicians, because the approach counted logins rather than clinical use."
+  ],
+  "findings": [
+   {
+    "intervention": "e-referral",
+    "metric": "referrals returned as incomplete",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 44,
+    "population": "5 hospitals and clinics in Kestrel County",
+    "broader": "all health providers in Canada",
+    "y1": 2020,
+    "y2": 2023
+   },
+   {
+    "intervention": "e-referral",
+    "metric": "clinicians using the record at least weekly",
+    "unit": "%",
+    "direction": "increase",
+    "value": 29,
+    "population": "clinicians in 16 regions of Kestrel County",
+    "broader": "clinicians across Kestrel County",
+    "y1": 2020,
+    "y2": 2023
+   },
+   {
+    "intervention": "e-referral",
+    "metric": "duplicate laboratory tests",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 25,
+    "population": "clinicians in 19 regions of Kestrel County",
+    "broader": "clinicians across Kestrel County",
+    "y1": 2020,
+    "y2": 2023
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "home_care-1",
+  "topic": "home_care",
+  "doc_type": "journal",
+  "authors": [
+   "Brennan, M.",
+   "Sorensen, E.",
+   "Ellison, E.",
+   "Oyelaran, N."
+  ],
+  "year": 2021,
+  "title": "Can hospital-at-home reduce pressure on the system? An evaluation in Tamarack Health Region",
+  "venue": "Review of Public Sector Analytics",
+  "sentences": [
+   "This study examines acute care delivered at home in the Tamarack Health Region.",
+   "We analysed administrative data from 32 sites between 2018 and 2021, comparing periods before and after hospital-at-home was introduced.",
+   "Across patients of 11 hospitals in the Tamarack Health Region, hospital-at-home was associated with an 18% reduction in 30-day readmissions between 2018 and 2021.",
+   "Hospital-at-home increased patients reporting high satisfaction by 18% in patients of 16 hospitals in the Tamarack Health Region (2018\u20132021).",
+   "We observed a 16% reduction in hospital bed-days used after hospital-at-home was introduced in older adults in 6 home-care programs in the Tamarack Health Region, comparing 2018 with 2021.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Hospital-at-home works best when paired with reliable home-care staffing; on its own it ran for less than eighteen months."
+  ],
+  "findings": [
+   {
+    "intervention": "hospital-at-home",
+    "metric": "30-day readmissions",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 18,
+    "population": "patients of 11 hospitals in the Tamarack Health Region",
+    "broader": "all hospital patients in the Tamarack Health Region",
+    "y1": 2018,
+    "y2": 2021
+   },
+   {
+    "intervention": "hospital-at-home",
+    "metric": "patients reporting high satisfaction",
+    "unit": "%",
+    "direction": "increase",
+    "value": 18,
+    "population": "patients of 16 hospitals in the Tamarack Health Region",
+    "broader": "all hospital patients in the Tamarack Health Region",
+    "y1": 2018,
+    "y2": 2021
+   },
+   {
+    "intervention": "hospital-at-home",
+    "metric": "hospital bed-days used",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 16,
+    "population": "older adults in 6 home-care programs in the Tamarack Health Region",
+    "broader": "older adults across Canada",
+    "y1": 2018,
+    "y2": 2021
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "home_care-2",
+  "topic": "home_care",
+  "doc_type": "journal",
+  "authors": [
+   "Grenier, K.",
+   "Underhill, V.",
+   "Tremblay, M."
+  ],
+  "year": 2019,
+  "title": "Rethinking acute care delivered at home: lessons from remote patient monitoring in three northern health authorities",
+  "venue": "Atlantic Policy Studies",
+  "sentences": [
+   "This study examines acute care delivered at home in three northern health authorities.",
+   "We analysed administrative data from 33 sites between 2015 and 2019, comparing periods before and after remote patient monitoring was introduced.",
+   "Remote patient monitoring reduced 30-day readmissions by 25% in patients of 6 hospitals in three northern health authorities (2015\u20132019).",
+   "We observed an 11% reduction in hospital bed-days used after remote patient monitoring was introduced in patients of 15 hospitals in three northern health authorities, comparing 2015 with 2019.",
+   "Across patients of 3 hospitals in three northern health authorities, remote patient monitoring was associated with an 11% increase in patients reporting high satisfaction between 2015 and 2019.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that remote patient monitoring should complement, not replace, 24-hour clinical backup, because the approach ran for less than eighteen months."
+  ],
+  "findings": [
+   {
+    "intervention": "remote patient monitoring",
+    "metric": "30-day readmissions",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 25,
+    "population": "patients of 6 hospitals in three northern health authorities",
+    "broader": "all hospital patients in three northern health authorities",
+    "y1": 2015,
+    "y2": 2019
+   },
+   {
+    "intervention": "remote patient monitoring",
+    "metric": "hospital bed-days used",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 11,
+    "population": "patients of 15 hospitals in three northern health authorities",
+    "broader": "all hospital patients in three northern health authorities",
+    "y1": 2015,
+    "y2": 2019
+   },
+   {
+    "intervention": "remote patient monitoring",
+    "metric": "patients reporting high satisfaction",
+    "unit": "%",
+    "direction": "increase",
+    "value": 11,
+    "population": "patients of 3 hospitals in three northern health authorities",
+    "broader": "all hospital patients in three northern health authorities",
+    "y1": 2015,
+    "y2": 2019
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "home_care-3",
+  "topic": "home_care",
+  "doc_type": "journal",
+  "authors": [
+   "Zielinski, P.",
+   "Grenier, L."
+  ],
+  "year": 2020,
+  "title": "Can early supported discharge reduce pressure on the system? An evaluation in three northern health authorities",
+  "venue": "Journal of Digital Health Operations",
+  "sentences": [
+   "This study examines acute care delivered at home in three northern health authorities.",
+   "We analysed administrative data from 21 sites between 2017 and 2019, comparing periods before and after early supported discharge was introduced.",
+   "We observed an 18% reduction in 30-day readmissions after early supported discharge was introduced in patients of 11 hospitals in three northern health authorities, comparing 2017 with 2019.",
+   "Across patients of 12 hospitals in three northern health authorities, early supported discharge was associated with a 34% reduction in hospital bed-days used between 2017 and 2019.",
+   "Early supported discharge increased patients reporting high satisfaction by 16% in patients of 3 hospitals in three northern health authorities (2017\u20132019).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect early supported discharge to succeed without 24-hour clinical backup, since it selected lower-risk patients."
+  ],
+  "findings": [
+   {
+    "intervention": "early supported discharge",
+    "metric": "30-day readmissions",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 18,
+    "population": "patients of 11 hospitals in three northern health authorities",
+    "broader": "all hospital patients in three northern health authorities",
+    "y1": 2017,
+    "y2": 2019
+   },
+   {
+    "intervention": "early supported discharge",
+    "metric": "hospital bed-days used",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 34,
+    "population": "patients of 12 hospitals in three northern health authorities",
+    "broader": "all hospital patients in three northern health authorities",
+    "y1": 2017,
+    "y2": 2019
+   },
+   {
+    "intervention": "early supported discharge",
+    "metric": "patients reporting high satisfaction",
+    "unit": "%",
+    "direction": "increase",
+    "value": 16,
+    "population": "patients of 3 hospitals in three northern health authorities",
+    "broader": "all hospital patients in three northern health authorities",
+    "y1": 2017,
+    "y2": 2019
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "home_care-4",
+  "topic": "home_care",
+  "doc_type": "report",
+  "authors": [
+   "Ballard, K."
+  ],
+  "year": 2022,
+  "title": "Hospital-at-home in practice: a 4-year review of hospital bed-days used in three northern health authorities",
+  "venue": "Office of the Auditor General of Marlow Province",
+  "sentences": [
+   "This report examines acute care delivered at home in three northern health authorities.",
+   "We analysed administrative data from 11 sites between 2018 and 2022, comparing periods before and after hospital-at-home was introduced.",
+   "Across patients of 8 hospitals in three northern health authorities, hospital-at-home was associated with a 33% reduction in hospital bed-days used between 2018 and 2022.",
+   "Hospital-at-home reduced 30-day readmissions by 27% in older adults in 3 home-care programs in three northern health authorities (2018\u20132022).",
+   "We observed a 7% increase in patients reporting high satisfaction after hospital-at-home was introduced in older adults in 11 home-care programs in three northern health authorities, comparing 2018 with 2022.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Hospital-at-home works best when paired with reliable home-care staffing; on its own it selected lower-risk patients."
+  ],
+  "findings": [
+   {
+    "intervention": "hospital-at-home",
+    "metric": "hospital bed-days used",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 33,
+    "population": "patients of 8 hospitals in three northern health authorities",
+    "broader": "all hospital patients in three northern health authorities",
+    "y1": 2018,
+    "y2": 2022
+   },
+   {
+    "intervention": "hospital-at-home",
+    "metric": "30-day readmissions",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 27,
+    "population": "older adults in 3 home-care programs in three northern health authorities",
+    "broader": "older adults across Canada",
+    "y1": 2018,
+    "y2": 2022
+   },
+   {
+    "intervention": "hospital-at-home",
+    "metric": "patients reporting high satisfaction",
+    "unit": "%",
+    "direction": "increase",
+    "value": 7,
+    "population": "older adults in 11 home-care programs in three northern health authorities",
+    "broader": "older adults across Canada",
+    "y1": 2018,
+    "y2": 2022
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "home_care-5",
+  "topic": "home_care",
+  "doc_type": "report",
+  "authors": [
+   "Ostrowski, J.",
+   "Hollis, E."
+  ],
+  "year": 2016,
+  "title": "Effects of remote patient monitoring on 30-day readmissions: a regional evaluation",
+  "venue": "Marlow Department of Health and Community Services",
+  "sentences": [
+   "This report examines acute care delivered at home in the Eastern Shore Health Region.",
+   "We analysed administrative data from 30 sites between 2010 and 2015, comparing periods before and after remote patient monitoring was introduced.",
+   "Remote patient monitoring reduced 30-day readmissions by 13% in older adults in 11 home-care programs in the Eastern Shore Health Region (2010\u20132015).",
+   "We observed a 13% reduction in hospital bed-days used after remote patient monitoring was introduced in patients of 10 hospitals in the Eastern Shore Health Region, comparing 2010 with 2015.",
+   "Across patients of 18 hospitals in the Eastern Shore Health Region, remote patient monitoring was associated with a 9% increase in patients reporting high satisfaction between 2010 and 2015.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that remote patient monitoring should complement, not replace, reliable home-care staffing, because the approach ran for less than eighteen months."
+  ],
+  "findings": [
+   {
+    "intervention": "remote patient monitoring",
+    "metric": "30-day readmissions",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 13,
+    "population": "older adults in 11 home-care programs in the Eastern Shore Health Region",
+    "broader": "older adults across Canada",
+    "y1": 2010,
+    "y2": 2015
+   },
+   {
+    "intervention": "remote patient monitoring",
+    "metric": "hospital bed-days used",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 13,
+    "population": "patients of 10 hospitals in the Eastern Shore Health Region",
+    "broader": "all hospital patients in the Eastern Shore Health Region",
+    "y1": 2010,
+    "y2": 2015
+   },
+   {
+    "intervention": "remote patient monitoring",
+    "metric": "patients reporting high satisfaction",
+    "unit": "%",
+    "direction": "increase",
+    "value": 9,
+    "population": "patients of 18 hospitals in the Eastern Shore Health Region",
+    "broader": "all hospital patients in the Eastern Shore Health Region",
+    "y1": 2010,
+    "y2": 2015
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "automated_decisions-1",
+  "topic": "automated_decisions",
+  "doc_type": "journal",
+  "authors": [
+   "Ingram, E.",
+   "Wojcik, W."
+  ],
+  "year": 2022,
+  "title": "Rethinking automated compliance decisions in income-support programs: lessons from an automated penalty engine in three northern health authorities",
+  "venue": "Journal of Rural and Remote Care",
+  "sentences": [
+   "This study examines automated compliance decisions in income-support programs in three northern health authorities.",
+   "We analysed administrative data from 29 sites between 2017 and 2022, comparing periods before and after an automated penalty engine was introduced.",
+   "Across cases handled by 16 service centres in three northern health authorities, an automated penalty engine was associated with a 38% increase in penalties overturned on review between 2017 and 2022.",
+   "An automated penalty engine increased complaints to the ombudsperson by 28% in cases handled by 10 service centres in three northern health authorities (2017\u20132022).",
+   "We observed a 30% reduction in cases reviewed by a human before a penalty after an automated penalty engine was introduced in recipients in 8 regional offices in three northern health authorities, comparing 2017 with 2022.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "An automated penalty engine works best when paired with human review before any penalty; on its own it could not explain individual decisions."
+  ],
+  "findings": [
+   {
+    "intervention": "an automated penalty engine",
+    "metric": "penalties overturned on review",
+    "unit": "%",
+    "direction": "increase",
+    "value": 38,
+    "population": "cases handled by 16 service centres in three northern health authorities",
+    "broader": "welfare programs across Canada",
+    "y1": 2017,
+    "y2": 2022
+   },
+   {
+    "intervention": "an automated penalty engine",
+    "metric": "complaints to the ombudsperson",
+    "unit": "%",
+    "direction": "increase",
+    "value": 28,
+    "population": "cases handled by 10 service centres in three northern health authorities",
+    "broader": "welfare programs across Canada",
+    "y1": 2017,
+    "y2": 2022
+   },
+   {
+    "intervention": "an automated penalty engine",
+    "metric": "cases reviewed by a human before a penalty",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 30,
+    "population": "recipients in 8 regional offices in three northern health authorities",
+    "broader": "all income-support recipients in three northern health authorities",
+    "y1": 2017,
+    "y2": 2022
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "automated_decisions-2",
+  "topic": "automated_decisions",
+  "doc_type": "journal",
+  "authors": [
+   "Dunmore, C.",
+   "Oyelaran, F.",
+   "Larocque, T.",
+   "Fairbairn, K."
+  ],
+  "year": 2018,
+  "title": "Algorithmic debt assessment in practice: a 4-year review of cases reviewed by a human before a penalty in Tamarack Health Region",
+  "venue": "Atlantic Policy Studies",
+  "sentences": [
+   "This study examines automated compliance decisions in income-support programs in the Tamarack Health Region.",
+   "We analysed administrative data from 15 sites between 2013 and 2017, comparing periods before and after algorithmic debt assessment was introduced.",
+   "Algorithmic debt assessment reduced cases reviewed by a human before a penalty by 48% in cases handled by 15 service centres in the Tamarack Health Region (2013\u20132017).",
+   "We observed a 37% increase in complaints to the ombudsperson after algorithmic debt assessment was introduced in recipients in 18 regional offices in the Tamarack Health Region, comparing 2013 with 2017.",
+   "Across cases handled by 10 service centres in the Tamarack Health Region, algorithmic debt assessment was associated with a 40% increase in penalties overturned on review between 2013 and 2017.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that algorithmic debt assessment should complement, not replace, plain-language notices, because the approach lacked a legal basis for some penalty types."
+  ],
+  "findings": [
+   {
+    "intervention": "algorithmic debt assessment",
+    "metric": "cases reviewed by a human before a penalty",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 48,
+    "population": "cases handled by 15 service centres in the Tamarack Health Region",
+    "broader": "welfare programs across Canada",
+    "y1": 2013,
+    "y2": 2017
+   },
+   {
+    "intervention": "algorithmic debt assessment",
+    "metric": "complaints to the ombudsperson",
+    "unit": "%",
+    "direction": "increase",
+    "value": 37,
+    "population": "recipients in 18 regional offices in the Tamarack Health Region",
+    "broader": "all income-support recipients in the Tamarack Health Region",
+    "y1": 2013,
+    "y2": 2017
+   },
+   {
+    "intervention": "algorithmic debt assessment",
+    "metric": "penalties overturned on review",
+    "unit": "%",
+    "direction": "increase",
+    "value": 40,
+    "population": "cases handled by 10 service centres in the Tamarack Health Region",
+    "broader": "welfare programs across Canada",
+    "y1": 2013,
+    "y2": 2017
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "automated_decisions-3",
+  "topic": "automated_decisions",
+  "doc_type": "journal",
+  "authors": [
+   "Lindqvist, H.",
+   "Hollis, E.",
+   "Dunmore, C."
+  ],
+  "year": 2021,
+  "title": "Effects of automated eligibility checks on complaints to the ombudsperson: a regional evaluation",
+  "venue": "International Review of Care Delivery",
+  "sentences": [
+   "This study examines automated compliance decisions in income-support programs in the Eastern Shore Health Region.",
+   "We analysed administrative data from 22 sites between 2015 and 2020, comparing periods before and after automated eligibility checks was introduced.",
+   "We observed a 56% increase in complaints to the ombudsperson after automated eligibility checks was introduced in cases handled by 15 service centres in the Eastern Shore Health Region, comparing 2015 with 2020.",
+   "Across cases handled by 7 service centres in the Eastern Shore Health Region, automated eligibility checks was associated with a 58% reduction in cases reviewed by a human before a penalty between 2015 and 2020.",
+   "Automated eligibility checks increased penalties overturned on review by 26% in recipients in 8 regional offices in the Eastern Shore Health Region (2015\u20132020).",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Decision-makers should not expect automated eligibility checks to succeed without human review before any penalty, since it could not explain individual decisions."
+  ],
+  "findings": [
+   {
+    "intervention": "automated eligibility checks",
+    "metric": "complaints to the ombudsperson",
+    "unit": "%",
+    "direction": "increase",
+    "value": 56,
+    "population": "cases handled by 15 service centres in the Eastern Shore Health Region",
+    "broader": "welfare programs across Canada",
+    "y1": 2015,
+    "y2": 2020
+   },
+   {
+    "intervention": "automated eligibility checks",
+    "metric": "cases reviewed by a human before a penalty",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 58,
+    "population": "cases handled by 7 service centres in the Eastern Shore Health Region",
+    "broader": "welfare programs across Canada",
+    "y1": 2015,
+    "y2": 2020
+   },
+   {
+    "intervention": "automated eligibility checks",
+    "metric": "penalties overturned on review",
+    "unit": "%",
+    "direction": "increase",
+    "value": 26,
+    "population": "recipients in 8 regional offices in the Eastern Shore Health Region",
+    "broader": "all income-support recipients in the Eastern Shore Health Region",
+    "y1": 2015,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "automated_decisions-4",
+  "topic": "automated_decisions",
+  "doc_type": "report",
+  "authors": [
+   "Sato, G."
+  ],
+  "year": 2024,
+  "title": "An automated penalty engine in practice: a 3-year review of cases reviewed by a human before a penalty in Eastern Shore Health Region",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines automated compliance decisions in income-support programs in the Eastern Shore Health Region.",
+   "We analysed administrative data from 37 sites between 2021 and 2024, comparing periods before and after an automated penalty engine was introduced.",
+   "Across cases handled by 5 service centres in the Eastern Shore Health Region, an automated penalty engine was associated with a 51% reduction in cases reviewed by a human before a penalty between 2021 and 2024.",
+   "An automated penalty engine increased complaints to the ombudsperson by 33% in recipients in 7 regional offices in the Eastern Shore Health Region (2021\u20132024).",
+   "We observed a 17% increase in penalties overturned on review after an automated penalty engine was introduced in recipients in 17 regional offices in the Eastern Shore Health Region, comparing 2021 with 2024.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "An automated penalty engine works best when paired with plain-language notices; on its own it lacked a legal basis for some penalty types."
+  ],
+  "findings": [
+   {
+    "intervention": "an automated penalty engine",
+    "metric": "cases reviewed by a human before a penalty",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 51,
+    "population": "cases handled by 5 service centres in the Eastern Shore Health Region",
+    "broader": "welfare programs across Canada",
+    "y1": 2021,
+    "y2": 2024
+   },
+   {
+    "intervention": "an automated penalty engine",
+    "metric": "complaints to the ombudsperson",
+    "unit": "%",
+    "direction": "increase",
+    "value": 33,
+    "population": "recipients in 7 regional offices in the Eastern Shore Health Region",
+    "broader": "all income-support recipients in the Eastern Shore Health Region",
+    "y1": 2021,
+    "y2": 2024
+   },
+   {
+    "intervention": "an automated penalty engine",
+    "metric": "penalties overturned on review",
+    "unit": "%",
+    "direction": "increase",
+    "value": 17,
+    "population": "recipients in 17 regional offices in the Eastern Shore Health Region",
+    "broader": "all income-support recipients in the Eastern Shore Health Region",
+    "y1": 2021,
+    "y2": 2024
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "automated_decisions-5",
+  "topic": "automated_decisions",
+  "doc_type": "report",
+  "authors": [
+   "Pemberton, R.",
+   "Castellano, C."
+  ],
+  "year": 2020,
+  "title": "Algorithmic debt assessment and complaints to the ombudsperson: evidence from three northern health authorities",
+  "venue": "Provincial Health Quality Council",
+  "sentences": [
+   "This report examines automated compliance decisions in income-support programs in three northern health authorities.",
+   "We analysed administrative data from 24 sites between 2015 and 2020, comparing periods before and after algorithmic debt assessment was introduced.",
+   "Algorithmic debt assessment increased complaints to the ombudsperson by 29% in recipients in 17 regional offices in three northern health authorities (2015\u20132020).",
+   "We observed a 29% reduction in cases reviewed by a human before a penalty after algorithmic debt assessment was introduced in cases handled by 17 service centres in three northern health authorities, comparing 2015 with 2020.",
+   "Across recipients in 11 regional offices in three northern health authorities, algorithmic debt assessment was associated with a 20% increase in penalties overturned on review between 2015 and 2020.",
+   "These estimates come from an observational design and may overstate the effect.",
+   "Our view is that algorithmic debt assessment should complement, not replace, human review before any penalty, because the approach could not explain individual decisions."
+  ],
+  "findings": [
+   {
+    "intervention": "algorithmic debt assessment",
+    "metric": "complaints to the ombudsperson",
+    "unit": "%",
+    "direction": "increase",
+    "value": 29,
+    "population": "recipients in 17 regional offices in three northern health authorities",
+    "broader": "all income-support recipients in three northern health authorities",
+    "y1": 2015,
+    "y2": 2020
+   },
+   {
+    "intervention": "algorithmic debt assessment",
+    "metric": "cases reviewed by a human before a penalty",
+    "unit": "%",
+    "direction": "decrease",
+    "value": 29,
+    "population": "cases handled by 17 service centres in three northern health authorities",
+    "broader": "welfare programs across Canada",
+    "y1": 2015,
+    "y2": 2020
+   },
+   {
+    "intervention": "algorithmic debt assessment",
+    "metric": "penalties overturned on review",
+    "unit": "%",
+    "direction": "increase",
+    "value": 20,
+    "population": "recipients in 11 regional offices in three northern health authorities",
+    "broader": "all income-support recipients in three northern health authorities",
+    "y1": 2015,
+    "y2": 2020
+   }
+  ],
+  "finding_sentence_idx": [
+   2,
+   3,
+   4
+  ],
+  "conclusion_idx": 6
+ },
+ {
+  "id": "automated_decisions-tribunal",
+  "topic": "automated_decisions",
+  "doc_type": "decision",
+  "authors": [
+   "Administrative Appeals Tribunal,"
+  ],
+  "year": 2021,
+  "title": "Hallett v Director of Income Support",
+  "venue": "Administrative Appeals Tribunal of Marlow Province",
+  "sentences": [
+   "The applicant challenged a penalty imposed by an automated compliance system.",
+   "The Tribunal found that the penalty was imposed without any person considering the applicant's circumstances.",
+   "A decision of this kind must be made by a person who is able to weigh the reasons for non-compliance.",
+   "The penalty is set aside and the matter is remitted for reconsideration."
+  ],
+  "findings": [],
+  "finding_sentence_idx": [],
+  "conclusion_idx": 2
+ }
+]
